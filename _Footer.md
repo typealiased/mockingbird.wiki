@@ -1,1 +1,1 @@
-<small>This wiki is a work-in-progress. Consider joining the [Slack channel](https://slofile.com/slack/birdopensource) if you can’t find what you’re looking for.</small>
+<small>This wiki is a work-in-progress. Need help? Join the [Slack channel](https://slofile.com/slack/birdopensource) or [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose).</small>
