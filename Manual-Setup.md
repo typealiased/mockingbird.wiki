@@ -21,16 +21,18 @@ Run any test to generate the initial `.generated.swift` mock files. By default, 
 
 This step is optional but highly recommended. For parallelized builds, Xcode will run the generate mocks build phase asynchronously to compiling the unit test target. This can lead to a race condition and build failures if source compilation starts before the mock files are generated.
 
-To guarantee that mock generation happens before source compilation, add a new Run Script Phase to your unit test target before the generate mocks Run Script Phase.
+To guarantee that mock generation happens before source compilation, add a new Run Script Phase to your test target **before** the generate mocks Run Script Phase.
 
 ```bash
 # Simple cache buster
 echo $RANDOM > '/tmp/mockingbird-cache-buster'
 ```
 
-Make sure to add `/tmp/mockingbird-cache-buster` to the _output_ files of the cache buster Run Script Phase.
+Then add `/tmp/mockingbird-cache-buster` to the _output_ files of the cache buster Run Script Phase.
 
-Next, modify the generate mocks Run Script Phase to include the following, preferably after the `mockingbird generate` call:
+[[images/Manual-Setup/clean-mockingbird-mocks.png]]
+
+Next, modify the generate mocks Run Script Phase to include the following after the `mockingbird generate` call:
 
 ```bash
 # Set up the cache buster for the next build
@@ -43,6 +45,8 @@ Finally, add each generated mock file to the _output_ files of the generate mock
 
 - `$(SRCROOT)/MockingbirdMocks/BirdMocks.generated.swift`
 - `$(SRCROOT)/MockingbirdMocks/BirdManagersMocks.generated.swift`
+
+[[images/Manual-Setup/generate-mockingbird-mocks.png]]
 
 ## Generate on Source Target Compilation
 
