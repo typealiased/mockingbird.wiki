@@ -1,13 +1,11 @@
-Last revised on September 16, 2019 for version `0.5.0`.
+Last benchmarked on September 16, 2019 for version `0.5.0`.
 
 ## Methodology
 
 - [hyperfine](https://github.com/sharkdp/hyperfine) is used for generator speed benchmarking.
 - [loc](https://github.com/cgag/loc) is used for file complexity benchmarking.
 
-The generator is run against 1,000 source files each containing 3 protocols with multiple levels of inheritance and 
-up to 15 members. See [TestbedCommand.swift](/MockingbirdCli/Interface/TestbedCommand.swift) for the
-benchmarking source template.
+The generator is run against 1,000 source files each containing 3 protocols with multiple levels of inheritance and up to 15 members. See [TestbedCommand.swift](/MockingbirdCli/Interface/TestbedCommand.swift) for the benchmarking source template.
 
 ```bash
 $ mockingbird testbed --output ./MockingbirdTestsHost/Performance --count 1000
@@ -17,13 +15,9 @@ All results are from a MacBook Pro (15-inch, 2018), 2.9 GHz Intel Core i9, 32 GB
 
 ## Generator Speed
 
-Since Mockingbird typically runs as part of the build process, it’s imperative that mocks generate quickly. 
-Mockingbird’s performance baseline is 1 ms per generated mock.
+Since Mockingbird typically runs as part of the build process, it’s imperative that mocks generate quickly. Mockingbird’s performance baseline is 1 ms per generated mock.
 
-Aside from leveraging best practices such as concurrency and caching, Mockingbird achieves reasonably good 
-performance by eschewing [Sourcery](https://github.com/krzysztofzablocki/Sourcery) and 
-[Stencil](https://github.com/stencilproject/Stencil). Although the frameworks provide a robust solution to parsing 
-and templating Swift sources, a more tailored approach allows for greater optimization.
+Aside from leveraging best practices such as concurrency and caching, Mockingbird achieves good performance through am optimized parser, SourceKit handler, and templating pipeline.
 
 ```bash
 $ hyperfine --warmup 10 'mockingbird generate --project ./Mockingbird.xcodeproj --target MockingbirdPerformanceTestsHost --output MockingbirdMocks.generated.swift'
@@ -37,9 +31,7 @@ This comes out to 0.51 ms per generated mock, which also includes the overhead i
 
 ## File Complexity
 
-It’s also important to consider the complexity of generated code which can negatively affect compile times for test 
-targets. Although not perfect, lines of code acts as a reasonable proxy for measuring file complexity. Mockingbird’s 
-baseline is 200 lines of code per generated mock.
+It’s also important to consider the complexity of generated code which can negatively affect compile times for test targets. Although not perfect, lines of code acts as a reasonable proxy for measuring file complexity. Mockingbird’s baseline is 200 lines of code per generated mock.
 
 ```bash
 $ loc MockingbirdMocks.generated.swift 
@@ -53,8 +45,7 @@ This comes out to 184 lines of code per generated mock.
 
 ## Comparisons
 
-For the sake of completeness, benchmarks for other Swift mocking frameworks with similar feature goals as 
-Mockingbird will be included here.
+For the sake of completeness, benchmarks for other Swift mocking frameworks with similar feature goals as Mockingbird will be included here.
 
 ### Cuckoo
 
