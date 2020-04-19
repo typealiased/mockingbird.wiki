@@ -32,7 +32,7 @@ source files, make sure they are not added as sources to any targets.
 
 ## Mocks are not generated for external types in third-party frameworks or libraries
 
-Please see [Mocking External Types](/Documentation/MockingExternalTypes.md) for details and best practices.
+Please see [[Mocking External Types|Mocking External Types]] for details and best practices.
 
 ## Editor placeholder in source file warning
 
@@ -52,7 +52,7 @@ the variable storing the mock has the concrete mock type, e.g. `MyTypeMock` inst
 ## Tests crash with an unable to load framework, image not found error
 
 Link Mockingbird and ensure that it’s included in the test bundle by
-[adding it to the Copy Files build phase](Documentation/LinkingTestTargets.md).
+[[adding it to the Copy Files build phase|Linking Test Targets]].
 
 ## Unable to stub or verify methods with arguments
 
