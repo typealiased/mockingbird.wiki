@@ -1,5 +1,3 @@
-# Linking Test Targets
-
 In your test target’s build phases you should:
 
 1. Add Mockingbird to the **Link Binary With Libraries** build phase.
