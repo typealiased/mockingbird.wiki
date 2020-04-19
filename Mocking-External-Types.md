@@ -1,5 +1,3 @@
-# Mocking External Types
-
 ## A Word of Caution
 
 There’s a saying that’s passed around the testing circles: “Don't mock what you don't own.” The key idea here is that
