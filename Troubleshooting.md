@@ -1,4 +1,4 @@
-Common problems and fixes. Currently sync’d with the Troubleshooting section in the [README](#troubleshooting).
+Common problems and fixes. Currently sync’d with the Troubleshooting section in the README.
 
 ## Mocks don’t exist or are out of date 
 
