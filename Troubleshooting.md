@@ -1,4 +1,4 @@
-Common problems and fixes. Currently sync’d with the Troubleshooting section in the [README](https://github.com/birdrides/mockingbird/blob/master/README.md).
+Common problems and fixes. Currently sync’d with the Troubleshooting section in the [README](#troubleshooting).
 
 ## Mocks don’t exist or are out of date 
 
