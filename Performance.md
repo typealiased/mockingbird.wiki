@@ -1,4 +1,4 @@
-<small>Last revised on September 16, 2019 for version `0.5.0`.</small>
+Last revised on September 16, 2019 for version `0.5.0`.
 
 ## Methodology
 
