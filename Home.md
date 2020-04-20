@@ -27,5 +27,5 @@ Mockingbird comes with a command line tool to configure projects within seconds.
 Although Mockingbird takes some inspiration from [Mockito](https://site.mockito.org), the syntax was designed from the ground up for Swift. The framework features a BDD-style testing API that is consistent and easy to use.
 
 - [[What kind of errors does Mockingbird emit for test failures?]]
-- [[Do I need to write boilerplate for methods with non-primitive argument types?|Design-Principles-and-Motivations#principle-3-small-details-matter]]
+- [[Do I need to write boilerplate for methods with non-primitive parameter types?|Design-Principles-and-Motivations#principle-3-small-details-matter]]
 - [[What’s with the squiggly arrow stubbing operator?]]
