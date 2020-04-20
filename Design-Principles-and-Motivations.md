@@ -6,7 +6,7 @@ Anything that can be automated (probably) should be automated. Mockingbird tries
 
 - Mockingbird uses the Xcode project to determine sources instead of manually-created lists of files that break when refactoring.
 - The CLI installer can configure a test target to start generating mocks within seconds.
-- Mockingbird’s parser is very robust and does not rely on developers annotating production code in order to generate valid mocks.
+- Mockingbird’s parser does not rely on developers annotating production code in order to generate valid mocks.
 
 ## Principle #2: Make it Super Fast
 
