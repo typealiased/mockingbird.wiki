@@ -27,7 +27,7 @@ Mocks are hand-written, but some boilerplate such as storing the number of invoc
 
 - Mocks require boilerplate and must be written by hand
 - Mocks can break when modifying the original mocked types
-- Developers must correctly call the framework in each mock implementation.
+- Developers must correctly call the framework in each mock implementation
 
 #### Examples
 
