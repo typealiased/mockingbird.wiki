@@ -18,7 +18,7 @@ A custom parsing pipeline allows Mockingbird to handle nearly all features of Sw
 Mockingbird comes with a command line tool to configure projects within seconds. Once added, Mockingbird automatically detect sources and dependencies without relying on brittle configuration files.
 
 - [How do I set up Mockingbird the easy way?](https://github.com/birdrides/mockingbird#setup)
-- [[Can I manually integrate Mockingbird into my project?]]
+- [[Can I manually integrate Mockingbird into my project?|Manual Setup]]
 - [[Does Mockingbird require me to manage configuration files or build phases?]]
 - [[How do I exclude certain files from being mocked?]]
 
