@@ -4,14 +4,15 @@
 
 Mockingbird is a Swift mocking framework that lets you throw away your hand-written mocks and write clean, readable tests.
 
+Read more about Mockingbird’s [[design principles and motivations|Design-Principles-and-Motivations]].
+
 ## Expansive Coverage of Swift
 
 A custom parsing pipeline allows Mockingbird to handle nearly all features of Swift without any code modifications or impact to build times.
 
-- [[What parts of Swift does Mockingbird support?]]
+- [[What parts of Swift does Mockingbird support?|Elephant-in-the-Room#comparison-table]]
 - [[How fast is Mockingbird?|Performance]]
-- [[Do I have to modify my production code to use Mockingbird?]]
-- [[Will Swift ever include first-class support for mocking?|Elephant in the Room]]
+- [[Will Swift ever include first-class support for mocking?|Elephant in the Room#first-class-mocking-support-in-swift]]
 
 ## Seamless Xcode Integration
 
@@ -19,14 +20,12 @@ Mockingbird comes with a command line tool to configure projects within seconds.
 
 - [How do I set up Mockingbird the easy way?](https://github.com/birdrides/mockingbird#setup)
 - [[Can I manually integrate Mockingbird into my project?|Manual Setup]]
-- [[Does Mockingbird require me to manage configuration files or build phases?]]
+- [[Does Mockingbird require me to manage configuration files or build phases?|Design-Principles-and-Motivations#principle-1-automate-all-the-things]]
 
 ## Convenient Testing API
 
 Although Mockingbird takes some inspiration from [Mockito](https://site.mockito.org), the syntax was designed from the ground up for Swift. The framework features a BDD-style testing API that is consistent and easy to use.
 
 - [[What kind of errors does Mockingbird emit for test failures?]]
-- [[Do I need to write boilerplate for methods with non-primitive argument types?]]
-- [[Why the squiggly arrow stubbing operator?]]
-- [[Is there support for relaxed mocks that return default values?]]
-- [[Why does Mockingbird not support partial mocks / spies?]]
+- [[Do I need to write boilerplate for methods with non-primitive argument types?|Design-Principles-and-Motivations#principle-3-small-details-matter]]
+- [[What’s with the squiggly arrow stubbing operator?]]
