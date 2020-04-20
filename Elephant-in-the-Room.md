@@ -88,7 +88,7 @@ For simplicity, the table below will only cover mock generators with a testing f
 | | | | |
 | Protocol Inheritance | ✅ | ✅ | ✅ |
 | Class Inheritance | ✅ | ✅ | ❌ |
-| External Type Inheritance | ✅ | ❌ | *️⃣ |
+| External Type Inheritance | ✅ | ❌ | ❌ |
 | | | | |
 | Mock Methods | ✅ | ✅ | ✅ |
 | Mock Properties | ✅ | ✅ | ✅ |
