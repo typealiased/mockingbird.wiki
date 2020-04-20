@@ -20,7 +20,6 @@ Mockingbird comes with a command line tool to configure projects within seconds.
 - [How do I set up Mockingbird the easy way?](https://github.com/birdrides/mockingbird#setup)
 - [[Can I manually integrate Mockingbird into my project?|Manual Setup]]
 - [[Does Mockingbird require me to manage configuration files or build phases?]]
-- [[How do I exclude certain files from being mocked?]]
 
 ## Convenient Testing API
 
