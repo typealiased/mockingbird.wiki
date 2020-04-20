@@ -9,8 +9,9 @@ Mockingbird is a Swift mocking framework that lets you throw away your hand-writ
 A custom parsing pipeline allows Mockingbird to handle nearly all features of Swift without any code modifications or impact to build times.
 
 - [[What parts of Swift does Mockingbird support?]]
-- [[How fast is Mockingbird?]]
+- [[How fast is Mockingbird?|Performance]]
 - [[Do I have to modify my production code to use Mockingbird?]]
+- [[Will Swift ever include first-class support for mocking?]]
 
 ## Seamless Xcode Integration
 
