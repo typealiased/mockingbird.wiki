@@ -47,7 +47,7 @@ Mocks are generated with implementations that use properties to store data about
 
 - Using uniquely named properties to store received invocations can result in cumbersome testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
 - General purpose testing frameworks do not provide common mocking primitives such as wildcard argument matching
-- Configuring the project to generate mocks takes more work than a standalone framework
+- Initial project setup can be non-trivial
 
 #### Examples
 
@@ -65,7 +65,7 @@ Mocks are generated with implementations that use a custom testing framework to 
 
 #### Drawbacks
 
-- Configuring the project to generate mocks takes more work than a standalone framework
+- Initial project setup can be non-trivial
 
 #### Examples
 
