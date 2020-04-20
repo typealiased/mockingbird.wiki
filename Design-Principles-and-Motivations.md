@@ -2,7 +2,7 @@ Although Swift has come a long way since its debut in 2014, tests largely still 
 
 ## Principle #1: Automate All The Things
 
-Mockingbird tries to eliminate error-prone parts of the process by being a little smarter in various ways.
+Anything that can be automated (probably) should be automated. Mockingbird tries to eliminate error-prone parts of the process by being slightly smarter in various ways.
 
 - Mockingbird uses the Xcode project to determine sources instead of manually-created lists of files that break when refactoring.
 - The CLI installer can configure a test target to start generating mocks within seconds.
@@ -17,6 +17,8 @@ The time it takes to build and test a target is the effective “speed of light�
 - Highly parallelized operation structure makes Mockingbird [[over 35x faster|Performance]] than similar frameworks on a 3,000 protocol benchmark.
 
 ## Principle #3: Small Details Matter
+
+Mockingbird tries to streamline the overall developer experience with a little bit of polish here and there.
 
 - Methods with custom parameter types can be stubbed and verified out-of-the-box without any boilerplate.
 - Mockingbird’s invocation syntax is consistent between stubbing and verification.
