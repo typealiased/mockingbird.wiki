@@ -8,7 +8,7 @@ Read more about Mockingbird’s [[design principles and motivations|Design-Princ
 
 ## Expansive Coverage of Swift
 
-A custom parsing pipeline allows Mockingbird to handle nearly all features of Swift without any code modifications or impact to build times.
+A custom parsing pipeline allows Mockingbird to handle nearly all features of Swift without any code modifications and minimal impact to build times.
 
 - [[What parts of Swift does Mockingbird support?|Elephant-in-the-Room#comparison-table]]
 - [[How fast is Mockingbird?|Performance]]
