@@ -1,0 +1,130 @@
+Let’s address the “elephant in the room”: what alternatives are there to Mockingbird and how do they compare? This analysis is designed to be as objective as possible; please send me a message if something seems biased or incorrect.
+
+## First-Class Mocking Support in Swift
+
+Swift does not provide an equivalent to `NSProxy`, which would allow for mocking frameworks that don’t require code generation. The closest analogue as of Swift 5 is `@dynamicCallable` and `@dynamicMemberLookup`, both of which were authored by [Chris Lattner](https://en.wikipedia.org/wiki/Chris_Lattner). 
+
+In a [later discussion](https://forums.swift.org/t/introduce-dynamic-member-fulfillment-of-protocols/13205/6) on extending `@dynamicMemberLookup` to behave more similarly to `NSProxy`, Lattner indicated that such a feature in Swift was not worth the tradeoff:
+
+> This was suggested and I specifically considered this and pushed back on this during the review process. [...] It also doesn't (IMO) provide enough benefit to be worth the compiler complexity that it would produce, in terms of generated thunks. I agree that this is something we "could" do, but as others have asked for, I'd love to see evidence of specific reasons we "should" do this.
+
+Based on Lattner’s response, it seems unlikely that Swift will gain powerful enough reflection APIs to support a first-class mocking solution anytime soon.
+
+## Third-Party Mocking Frameworks
+
+Mocking frameworks for Swift come in a wide range in complexity, from toolkits that assist in hand writing mocks to automatic code generators. To disambiguate the space, we separate mocking frameworks into three distinct categories.
+
+### Frameworks for Hand-Writing Mocks
+
+Mocks are hand-written, but some boilerplate such as storing the number of invocations or the arguments received are abstracted into a helper provided by the framework.
+
+#### Benefits
+
+- Lightweight mocking framework with few or no dependencies
+- No code generation makes it very easy to integrate into projects
+
+#### Drawbacks
+
+- Mocks require boilerplate and must be written by hand
+- Mocks can break when modifying the original mocked types
+- Developers must correctly call the framework in each mock implementation.
+
+#### Examples
+
+- Mockit
+- InstantMock
+
+### Raw Mock Generators (without Testing Framework)
+
+Mocks are generated with implementations that use properties to store data about received invocations. Another testing framework such as `XCTest` or `Quick` is then used to assert expectations.
+
+#### Benefits
+
+- Code generation eliminates the need to write mocks by hand
+- Developers can use a testing framework that they are familiar with
+
+#### Drawbacks
+
+- Using uniquely named properties to store received invocations can result in cumbersome testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
+- General purpose testing frameworks do not provide common mocking primitives such as wildcard argument matching
+- Configuring the project to generate mocks takes more work than a standalone framework
+
+#### Examples
+
+- Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”
+- Mockolo
+
+### Mock Generators with Testing Framework
+
+Mocks are generated with implementations that use a custom testing framework to store data about received invocations.
+
+#### Benefits
+
+- Code generation eliminates the need to write mocks by hand
+- Custom testing framework can provide clear and expressive APIs for mocking, stubbing, and verification
+
+#### Drawbacks
+
+- Configuring the project to generate mocks takes more work than a standalone framework
+
+#### Examples
+
+- Mockingbird
+- Cuckoo
+- SwiftyMocky
+
+## Comparison Table
+
+For simplicity, the table below will only cover mock generators with a testing framework.
+
+- ✅ = Full support
+- *️⃣ = Partial support (significant known limitations or issues)
+- ❌ = No support
+
+|  | Mockingbird | Cuckoo | SwiftyMocky |
+| --- | --- | --- | --- |
+| Protocol Mocks | ✅ | ✅ | ✅ |
+| Class Mocks | ✅ | ✅ | ❌ |
+| | | | |
+| Protocol Inheritance | ✅ | ✅ | ✅ |
+| Class Inheritance | ✅ | ✅ | ❌ |
+| External Type Inheritance | ✅ | ❌ | *️⃣ |
+| | | | |
+| Mock Methods | ✅ | ✅ | ✅ |
+| Mock Properties | ✅ | ✅ | ✅ |
+| Mock Static Methods | ✅ | ✅ | ✅ |
+| Mock Static Properties | ✅ | ✅ | ✅ |
+| Mock Subscripts | ✅ | ❌ | ✅ |
+| | | | |
+| Stub Returning Value | ✅ | ✅ | ✅ |
+| Stub Throwing Errors | ✅ | ✅ | ✅ |
+| Stub Parameterized Implementation | ✅ | ✅ | ✅ |
+| Stub Original Implementation (Spy) | ❌* | ✅ | ❌ |
+| Stub Sequence of Values | ✅ | ✅ | ✅ |
+| | | | |
+| Protocol Level Generics | ✅ | *️⃣ | *️⃣ |
+| Class Level Generics | ✅ | *️⃣ | ❌ |
+| Function Level Generics | ✅ | ✅ | ✅ |
+| Subscript Generics | ✅ | ❌ | ✅ |
+| | | | |
+| Nested Classes | ✅ | ❌ | ❌ |
+| Type Aliasing | ✅ | ✅ | ✅ |
+| Fully-Qualified Type References | ✅ | ❌ | ❌ |
+| Compilation Conditions | ✅ | ❌ | ❌ |
+| | | | |
+| Exact Value Argument Matching | ✅ | ✅ | ✅ |
+| Wildcard Value Argument Matching | ✅ | ✅ | ✅ |
+| | | | |
+| Relaxed Mocks / Default Return Values | ✅ | ✅ | ✅ |
+| In Order Verification | ✅ | ❌ | ❌ |
+| Asynchronous Verification | ✅ | ❌ | ❌ |
+| Thread-Safe Testing | ✅ | ❌ | ❌ |
+| Argument Capturing | ✅ | ✅ | ✅ |
+| | | | |
+| Automatic Source File Discovery | ✅ | ❌ | ❌ |
+| Source File Exclusion | ✅ | ✅ | ✅ |
+| Generated Output Caching | ✅ | ✅** | ✅** |
+
+\* Please see [[Why does Mockingbird not support partial mocks / spies?]] for more information
+
+\** Relies on specifying all source files as inputs to the Run Script Phase
