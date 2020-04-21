@@ -2,7 +2,7 @@ A random collection of (potentially controversial) design choices in the framewo
 
 ## One Operator to Rule Them All
 
-Also known as the “squiggly arrow,” the `~>` infix operator is used in Mockingbird to create stubbed implementations like so:
+The `~>` infix operator, also known as the stubbing operator, is used in Mockingbird to stub methods and properties.
 
 ```swift
 given(bird.getName()) ~> "Ryan"
