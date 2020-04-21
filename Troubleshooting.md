@@ -1,4 +1,5 @@
-Common problems and fixes. Currently sync’d with the Troubleshooting section in the README.
+Common problems and fixes. Need help? Join the [Slack channel](https://slofile.com/slack/birdopensource) or
+[file an issue](https://github.com/birdrides/mockingbird/issues/new/choose).
 
 ## Mocks don’t exist or are out of date 
 
