@@ -8,8 +8,8 @@ Find the log message for `Run custom shell script 'Generate Mockingbird Mocks'` 
 
 [[images/Debugging-the-Generator/build-logs.png]]
 
-## Increase the Log Verbosity
+## Check the Configured Build Phase
 
-To increase the log verbosity, specify `--verbose` in the configured build phase.
+Open the Build Settings for the test target and expand the build phase named “Generate Mockingbird Mocks.” To increase the log verbosity, specify `--verbose`, making sure to include the preceding `\` on the line above.
 
 [[images/Debugging-the-Generator/add-verbose.png]]
