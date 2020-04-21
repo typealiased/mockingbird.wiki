@@ -125,8 +125,8 @@ For simplicity, the table below will only cover mock generators with a testing f
 | Source File Exclusion | ✅ | ✅ | ✅ |
 | Generated Output Caching | ✅ | ✅** | ✅** |
 
-\* Please see [[Why does Mockingbird not support partial mocks / spies?]] for more information
+† Available in 0.12.0
+
+\* See [[Why does Mockingbird not support partial mocks / spies?]] for more information
 
 \** Relies on specifying all source files as inputs to the Run Script Phase
-
-† Available in 0.12.0
