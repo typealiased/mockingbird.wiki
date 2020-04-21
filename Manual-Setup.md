@@ -1,5 +1,3 @@
-# Manual Setup
-
 ## Generate on Test Target Compilation
 
 This is the recommended approach and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
@@ -59,4 +57,4 @@ First, add new Run Script Phases to each source target that should generate mock
 mockingbird generate
 ```
 
-Build each source target to generate the `.generated.swift` mock files. By default, Mockingbird will output mock files for each source target into the `$(SRCROOT)/MockingbirdMocks` directory. Add all generated mock files to your unit test target sources.
+Build each source target to generate the `.generated.swift` mock files. By default, Mockingbird will output mock files for each source target into the `$(SRCROOT)/MockingbirdMocks` directory. Add each generated mock file to your test target sources.
