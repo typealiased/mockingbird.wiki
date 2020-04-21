@@ -94,18 +94,18 @@ For simplicity, the table below will only cover mock generators with a testing f
 | Mock Properties | ✅ | ✅ | ✅ |
 | Mock Static Methods | ✅ | ✅ | ✅ |
 | Mock Static Properties | ✅ | ✅ | ✅ |
-| Mock Subscripts | ✅ | ❌ | ✅ |
+| Mock Subscripts | ✅† | ❌ | ✅ |
 | | | | |
 | Stub Returning Value | ✅ | ✅ | ✅ |
 | Stub Throwing Errors | ✅ | ✅ | ✅ |
 | Stub Parameterized Implementation | ✅ | ✅ | ✅ |
 | Stub Original Implementation (Spy) | ❌* | ✅ | ❌ |
-| Stub Sequence of Values | ✅ | ✅ | ✅ |
+| Stub Sequence of Values | ✅† | ✅ | ✅ |
 | | | | |
 | Protocol Level Generics | ✅ | *️⃣ | *️⃣ |
 | Class Level Generics | ✅ | *️⃣ | ❌ |
 | Function Level Generics | ✅ | ✅ | ✅ |
-| Subscript Generics | ✅ | ❌ | ✅ |
+| Subscript Generics | ✅† | ❌ | ✅ |
 | | | | |
 | Nested Classes | ✅ | ❌ | ❌ |
 | Type Aliasing | ✅ | ✅ | ✅ |
@@ -128,3 +128,5 @@ For simplicity, the table below will only cover mock generators with a testing f
 \* Please see [[Why does Mockingbird not support partial mocks / spies?]] for more information
 
 \** Relies on specifying all source files as inputs to the Run Script Phase
+
+† Available in 0.12.0
