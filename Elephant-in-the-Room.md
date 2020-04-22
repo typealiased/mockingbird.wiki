@@ -58,7 +58,7 @@ Mocks are generated with implementations that use properties to store data about
 
 ### Mock Generators with Testing Framework
 
-Mocks are generated with implementations that use a custom testing framework to store data about received invocations.
+Mocks are generated with implementations that use a custom testing framework to store data about received invocations and verify expectations.
 
 #### Benefits
 
@@ -79,6 +79,8 @@ Mocks are generated with implementations that use a custom testing framework to 
 - SwiftyMocky
 
 ## Comparison Table
+
+Of the three categories of mocking frameworks, the third seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework.
 
 For simplicity, the table below will only cover mock generators with a testing framework.
 
