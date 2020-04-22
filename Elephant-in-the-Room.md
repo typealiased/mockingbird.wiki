@@ -80,7 +80,7 @@ Mocks are generated with implementations that use a custom testing framework to 
 
 ## Feature Comparison
 
-Of the three categories of mocking frameworks, mock generators with a testing framework seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
+Using a mock generator with a testing framework seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
 
 - ✅ = Full support
 - *️⃣ = Partial support (significant known limitations or issues)
