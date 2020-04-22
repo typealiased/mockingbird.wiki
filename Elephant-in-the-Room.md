@@ -99,18 +99,18 @@ Using a mock generator with a testing framework seems to make the most sense giv
 | Mock Properties | ✅ | ✅ | ✅ |
 | Mock Static Methods | ✅ | ✅ | ✅ |
 | Mock Static Properties | ✅ | ✅ | ✅ |
-| Mock Subscripts | ✅† | ❌ | ✅ |
+| Mock Subscripts | ✅* | ❌ | ✅ |
 | | | | |
 | Stub Returning Value | ✅ | ✅ | ✅ |
 | Stub Throwing Errors | ✅ | ✅ | ✅ |
 | Stub Parameterized Implementation | ✅ | ✅ | ✅ |
-| Stub Original Implementation (Spy) | ❌* | ✅ | ❌ |
-| Stub Sequence of Values | ✅† | ✅ | ✅ |
+| Stub Original Implementation (Spy) | ❌† | ✅ | ❌ |
+| Stub Sequence of Values | ✅* | ✅ | ✅ |
 | | | | |
 | Protocol Level Generics | ✅ | ✴️ | ✴️ |
 | Class Level Generics | ✅ | ✴️ | ❌ |
 | Function Level Generics | ✅ | ✅ | ✅ |
-| Subscript Generics | ✅† | ❌ | ✅ |
+| Subscript Generics | ✅* | ❌ | ✅ |
 | | | | |
 | Nested Classes | ✅ | ❌ | ❌ |
 | Type Aliasing | ✅ | ✅ | ✅ |
@@ -128,10 +128,10 @@ Using a mock generator with a testing framework seems to make the most sense giv
 | | | | |
 | Automatic Source File Discovery | ✅ | ❌ | ❌ |
 | Source File Exclusion | ✅ | ✅ | ✅ |
-| Generated Output Caching | ✅ | ✅** | ✅** |
+| Generated Output Caching | ✅ | ✅‡ | ✅‡ |
 
-† Available in Mockingbird 0.12.0
+\* Available in Mockingbird 0.12.0
 
-\* See [[Opinionated Design Choices|Opinionated Design Choices]] for more information
+† See [[Opinionated Design Choices|Opinionated Design Choices]] for more information
 
-\** Relies on specifying all source files as inputs to the Run Script Phase
+‡ Relies on specifying all source files as inputs to the Run Script Phase
