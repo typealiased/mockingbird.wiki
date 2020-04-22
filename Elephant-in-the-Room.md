@@ -12,7 +12,7 @@ Based on Lattner’s response, it seems unlikely that Swift will gain powerful e
 
 ## Other Third-Party Mocking Frameworks
 
-Mocking frameworks for Swift come in a wide range in complexity, from toolkits that assist in hand writing mocks to automatic code generators. To disambiguate the space, we separate mocking frameworks into three distinct categories.
+Mocking frameworks for Swift come in a wide range in complexity, from toolkits that assist in hand writing mocks to automatic code generators. To disambiguate the space, we can separate mocking frameworks into three distinct categories.
 
 ### Frameworks for Hand-Writing Mocks
 
