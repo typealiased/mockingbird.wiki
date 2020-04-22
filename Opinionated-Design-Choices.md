@@ -19,6 +19,6 @@ When evaluating this syntax, we asked ourselves a few questions:
   - And as a bonus, the two character stubbing operator is a bit quicker to type out.
 - Third, how likely is it to conflict with existing usages? Could the operator be confusing in projects that import or define similar operators?
   - An analysis of open source repositories on GitHub reveals that very few Swift code bases use this operator, likely because it is a [vestigial part](https://forums.swift.org/t/whats-the-deal-with-infix-operator/11612) of the Swift standard library.
-  - Furthermore, based on the anecdata collected at Bird (which uses ReactiveSwift), the answer is “no”.
+  - Furthermore, based on the anecdata collected at Bird which uses ReactiveSwift, developers were not confused by the stubbing operator and feedback was largely positive.
 
 Taking everything into account, we decided to go with the stubbing operator you see today.
