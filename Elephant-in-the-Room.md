@@ -42,11 +42,12 @@ Mocks are generated with implementations that use properties to store data about
 
 - Code generation eliminates the need to write mocks by hand
 - Developers can use a testing framework that they are familiar with
+- Depending on the generator, build and compile times may increase
 
 #### Drawbacks
 
 - Using uniquely named properties to store received invocations can result in cumbersome testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
-- General purpose testing frameworks do not provide common mocking primitives such as wildcard argument matching
+- General purpose testing frameworks like `XCTest` do not provide commonly used APIs found in mocking frameworks
 - Initial project setup can be non-trivial
 
 #### Examples
@@ -66,6 +67,8 @@ Mocks are generated with implementations that use a custom testing framework to 
 #### Drawbacks
 
 - Initial project setup can be non-trivial
+- Depending on the generator, build and compile times may increase
+- There is a learning curve and additional complexity when using a custom testing framework
 
 #### Examples
 
