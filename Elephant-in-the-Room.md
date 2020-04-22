@@ -132,6 +132,6 @@ Using a mock generator with a testing framework seems to make the most sense giv
 
 \* Available in Mockingbird 0.12.0
 
-† See [[Opinionated Design Choices|Opinionated Design Choices]] for more information
+† See [[Opinionated Design Choices|Opinionated Design Choices#dont-spy-on-me]] for more information
 
 ‡ Relies on specifying all source files as inputs to the Run Script Phase
