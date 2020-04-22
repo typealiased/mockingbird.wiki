@@ -130,7 +130,7 @@ Of the three categories of mocking frameworks, mock generators with a testing fr
 | Source File Exclusion | ✅ | ✅ | ✅ |
 | Generated Output Caching | ✅ | ✅** | ✅** |
 
-† Available in 0.12.0
+† Available in Mockingbird 0.12.0
 
 \* See [[Opinionated Design Choices|Opinionated Design Choices]] for more information
 
