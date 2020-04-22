@@ -83,7 +83,7 @@ Mocks are generated with implementations that use a custom testing framework to 
 Using a mock generator with a testing framework seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
 
 - ✅ = Full support
-- *️⃣ = Partial support (significant known limitations or issues)
+- ✴️ = Partial support (significant known limitations or issues)
 - ❌ = No support
 
 |  | Mockingbird | Cuckoo | SwiftyMocky |
@@ -107,8 +107,8 @@ Using a mock generator with a testing framework seems to make the most sense giv
 | Stub Original Implementation (Spy) | ❌* | ✅ | ❌ |
 | Stub Sequence of Values | ✅† | ✅ | ✅ |
 | | | | |
-| Protocol Level Generics | ✅ | *️⃣ | *️⃣ |
-| Class Level Generics | ✅ | *️⃣ | ❌ |
+| Protocol Level Generics | ✅ | ✴️ | ✴️ |
+| Class Level Generics | ✅ | ✴️ | ❌ |
 | Function Level Generics | ✅ | ✅ | ✅ |
 | Subscript Generics | ✅† | ❌ | ✅ |
 | | | | |
