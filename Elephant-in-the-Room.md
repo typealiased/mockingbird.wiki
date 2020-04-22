@@ -1,6 +1,6 @@
 Let’s address the “elephant in the room”: what alternatives are there to Mockingbird and how do they compare? This analysis is designed to be as objective as possible; please send me a message if something seems biased or incorrect.
 
-## First-Class Mocking Support in Swift
+## Waiting for First-Class Mocking Support in Swift
 
 Swift does not provide an equivalent to `NSProxy`, which would allow for mocking frameworks that don’t require code generation. The closest analogue as of Swift 5 is `@dynamicCallable` and `@dynamicMemberLookup`, both of which were authored by [Chris Lattner](https://en.wikipedia.org/wiki/Chris_Lattner). 
 
@@ -10,7 +10,7 @@ In a [later discussion](https://forums.swift.org/t/introduce-dynamic-member-fulf
 
 Based on Lattner’s response, it seems unlikely that Swift will gain powerful enough reflection APIs to support a first-class mocking solution anytime soon.
 
-## Third-Party Mocking Frameworks
+## Other Third-Party Mocking Frameworks
 
 Mocking frameworks for Swift come in a wide range in complexity, from toolkits that assist in hand writing mocks to automatic code generators. To disambiguate the space, we separate mocking frameworks into three distinct categories.
 
