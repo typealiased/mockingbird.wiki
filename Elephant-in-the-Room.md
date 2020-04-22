@@ -34,7 +34,7 @@ Mocks are hand-written, but some boilerplate such as storing the number of invoc
 - Mockit
 - InstantMock
 
-### Raw Mock Generators (without Testing Framework)
+### Raw Mock Generators (without a Testing Framework)
 
 Mocks are generated with implementations that use properties to store data about received invocations. Another testing framework such as `XCTest` or `Quick` is then used to assert expectations.
 
@@ -56,7 +56,7 @@ Mocks are generated with implementations that use properties to store data about
 - Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”
 - Mockolo
 
-### Mock Generators with Testing Framework
+### Mock Generators with a Testing Framework
 
 Mocks are generated with implementations that use a custom testing framework to store data about received invocations and verify expectations.
 
@@ -78,11 +78,9 @@ Mocks are generated with implementations that use a custom testing framework to 
 - Cuckoo
 - SwiftyMocky
 
-## Comparison Table
+## Feature Comparison
 
-Of the three categories of mocking frameworks, the third seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework.
-
-For simplicity, the table below will only cover mock generators with a testing framework.
+Of the three categories of mocking frameworks, mock generators with a testing framework seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
 
 - ✅ = Full support
 - *️⃣ = Partial support (significant known limitations or issues)
