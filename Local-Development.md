@@ -8,7 +8,7 @@ This really ought to be automated, but for now it is not.
 2. Run `$ swift package generate-xcodeproj && make setup-project`
 3. Comment out `.library(name: "MockingbirdGenerator")`
 4. Clean up folder references and add `Xcode/XCConfigs` as a group
-5. Update macOS min target for global Mockingbird project and remove overridden defaults in `MockingbirdCli`, `MockingbirdGenerator`, `MockingbirdFramework`, and `XcodeProj`
+5. Update macOS min target for global Mockingbird project and remove overridden defaults in `MockingbirdCli`, `MockingbirdGenerator`, and `XcodeProj`
 6. Add Xcode configs to Debug and Release configurations
 7. Set `TARGET_NAME` user-defined build setting to `Mockingbird` for the `MockingbirdFramework` target
 8. Re-install the Mockingbird CLI onto `MockingbirdTests` and edit the build phase to point to `${BUILT_PRODUCTS_DIR}/MockingbirdCli`
