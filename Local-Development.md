@@ -1,3 +1,5 @@
+Various local workflows for making changes to the Mockingbird source code. This page is a work in progress.
+
 ## Adding a new SPM dependency
 
 This really ought to be automated, but for now it is not.
