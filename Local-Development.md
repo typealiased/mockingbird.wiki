@@ -31,6 +31,5 @@ This really ought to be automated, but for now it is not.
 5. Update macOS min target for global Mockingbird project and remove overridden defaults in `MockingbirdCli`, `MockingbirdGenerator`, and `XcodeProj`
 6. Add Xcode configs to Debug and Release configurations
 7. Set `TARGET_NAME` user-defined build setting to `Mockingbird` for the `MockingbirdFramework` target
-8. Re-install the Mockingbird CLI onto `MockingbirdTests` and edit the build phase to point to `${BUILT_PRODUCTS_DIR}/MockingbirdCli`
+8. Re-install the Mockingbird CLI onto `MockingbirdTests` and edit the build phase to point to `${BUILT_PRODUCTS_DIR}/MockingbirdCli` and add the `MockingbirdCli` product to `MockingbirdTests` dependencies
 9. Add `MockingbirdTestsHost.h` as a public header file to the `MockingbirdTestsHost` target
-10. Add the `MockingbirdCli` product to `MockingbirdTests` dependencies
