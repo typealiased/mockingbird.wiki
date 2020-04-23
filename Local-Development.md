@@ -1,4 +1,4 @@
-Various local workflows for making changes to the Mockingbird source code. This page is a work in progress.
+Various workflows for making local changes to the Mockingbird source code. This page is a work in progress.
 
 ## Adding a new SPM dependency
 
