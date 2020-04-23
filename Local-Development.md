@@ -33,3 +33,4 @@ This really ought to be automated, but for now it is not.
 7. Set `TARGET_NAME` user-defined build setting to `Mockingbird` for the `MockingbirdFramework` target
 8. Re-install the Mockingbird CLI onto `MockingbirdTests` and edit the build phase to point to `${BUILT_PRODUCTS_DIR}/MockingbirdCli`
 9. Add `MockingbirdTestsHost.h` as a public header file to the `MockingbirdTestsHost` target
+10. Add the `MockingbirdCli` product to `MockingbirdTests` dependencies
