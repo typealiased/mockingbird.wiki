@@ -33,4 +33,7 @@ This really ought to be automated, but for now it is not.
 7. Set `TARGET_NAME` user-defined build setting to `Mockingbird` for the `MockingbirdFramework` target
 8. Re-install the Mockingbird CLI onto `MockingbirdTests` and edit the build phase to point to `${BUILT_PRODUCTS_DIR}/MockingbirdCli` and add the `MockingbirdCli` product to `MockingbirdTests` dependencies
 9. Add `MockingbirdTestsHost.h` as a public header file to the `MockingbirdTestsHost` target
-10. Add a `Generate Embedded Swift Syntax Parser Dylib` Run Script Phase to `MockingbirdGenerator` before the `Compile Sources` phase with the contents `""${SRCROOT}/Scripts/generate-resource-file.sh" "${SCRIPT_INPUT_FILE_0}" "${SCRIPT_OUTPUT_FILE_0}" 'swiftSyntaxParserDylib'` and corresponding input and output files
+10. Add a `Generate Embedded Swift Syntax Parser Dylib` Run Script Phase to `MockingbirdGenerator` before the `Compile Sources` phase
+- Contents: `""${SRCROOT}/Scripts/generate-resource-file.sh" "${SCRIPT_INPUT_FILE_0}" "${SCRIPT_OUTPUT_FILE_0}" 'swiftSyntaxParserDylib'`
+- Input File: `$(SRCROOT)/MockingbirdGenerator/Libraries/lib_InternalSwiftSyntaxParser.dylib`
+- Output File: `$(SRCROOT)/MockingbirdGenerator/Libraries/SwiftSyntaxParserDylib.generated.swift`
