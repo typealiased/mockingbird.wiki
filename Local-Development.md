@@ -22,7 +22,7 @@ If you’ve modified the generator, you very likely should add an end-to-end tes
 
 ## Adding a New SPM Dependency
 
-This really ought to be automated, but for now it is not.
+This really ought to be automated, but for now it is not. (We shouldn’t be adding new dependencies frequently anyway.)
 
 1. Add to `Package.swift` and uncomment `.library(name: "MockingbirdGenerator")`
 2. Run `$ swift package generate-xcodeproj && make setup-project`
