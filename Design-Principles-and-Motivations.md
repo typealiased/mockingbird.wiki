@@ -12,7 +12,7 @@ Anything that can be automated (probably) should be automated. Mockingbird tries
 
 The time it takes to build and test a target is the effective “speed of light” during development and plays a big role in productivity. Mockingbird uses an optimized code generation pipeline to minimize its overhead.
 
-- Mockingbird’s custom SourceKit interface only parses what is needed to generate mocks.
+- Mockingbird’s custom SwiftSyntax and SourceKit interface only parses what is needed to generate mocks.
 - Smart per-module and per-project caching allows for quicker subsequent test runs.
 - Highly parallelized operation structure makes Mockingbird [[over 35x faster|Performance]] than similar frameworks on a 3,000 protocol benchmark.
 
