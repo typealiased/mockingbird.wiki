@@ -55,6 +55,8 @@ This is the easier of the two manual integration methods, but might cause slower
 First, add new Run Script Phases to each source target that should generate mocks. Include other [generator options](https://github.com/birdrides/mockingbird#generate) as needed.
 
 ```bash
+set -e
+
 # Generate mocks for a source target
 mockingbird generate
 ```
