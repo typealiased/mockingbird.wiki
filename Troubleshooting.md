@@ -41,6 +41,6 @@ This usually happens when trying to stub or verify a mock that was explicitly co
 
 Link Mockingbird and ensure that it’s included in the test bundle by [[adding it to the Copy Files build phase|Linking Test Targets]].
 
-## Unable to stub or verify methods with arguments
+## Unable to stub or verify methods with parameters
 
 Ensure that all parameter types explicitly conform to `Equatable` or work when compared by reference. Note that `struct` types that implicitly conform to `Equatable` have undefined behavior. Use a wildcard [argument matcher](https://github.com/birdrides/mockingbird#argument-matching) such as `any()` or `any(where:)` to match non-equatable or implicitly equatable types.
