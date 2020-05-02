@@ -1,12 +1,14 @@
 ## Generate on Test Target Compilation
 
-This is the recommended approach and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
+This is the recommended manual setup approach and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
 
 ### Add Generate Mocks Build Phase
 
 First, add a new Run Script Phase to your unit test target before the Compile Sources phase. Specify the source targets that should generate mocks as arguments and include other [generator options](https://github.com/birdrides/mockingbird#generate) as needed.
 
 ```bash
+set -e
+
 # Specify the source targets that should generate mocks
 mockingbird generate --targets Bird BirdManagers
 ```
