@@ -8,3 +8,31 @@ The generator can output diagnostic warnings that integrate with Xcode’s build
 | `not-mockable` | Warn when skipping declarations that cannot be mocked. |
 | `undefined-type` | Warn on external types not defined in a supporting source file. |
 | `type-inference` | Warn when skipping complex property assignments in class mocks. |
+
+## Runtime Test Failures
+
+Test failures typically occur when evaluating `verify` statements and will show up in the Xcode “Test navigator” sidebar.
+
+#### Missing stubbed implementation for '*A*'
+
+A mocked method that must return a value was called without a stubbed implementation. This error is fatal and Mockingbird will try to gracefully stop the current test run without affecting other tests. Note that stubbed implementation errors will be attributed to the line where the mock was initialized, rather than the specific test case due to limitations with XCTest.
+
+#### Got *N* invocations of '*A*' but expected *M*
+
+The actual number of invocations of a method did not match the expected count. Parameterized methods must have parameter types that explicitly conform to `Equatable` or be matched with a wildcard [argument matcher](https://github.com/birdrides/mockingbird#argument-matching).
+
+#### Unable to simultaneously satisfy expectations
+
+The recorded invocations did not pass the in order verification expectations. Due to ambiguity with which `verify` statement is actually responsible for the failure, the error is attributed to the enclosing in order block.
+
+#### Got unexpected invocations (*before*|*after*) '*A*'
+
+In order verification failed for one of the optional invariants. Due to ambiguity with which expectation constraint is actually responsible for the failure, the error is attributed to the in order block.
+
+## Compile Time Generator Errors
+
+Mockingbird uses availability attributes and diagnostic errors to signal when there are known issues during code generation. This differs from errors caused by a misconfigured project (or more rarely, a generator bug) where the [[generated mock does not compile|Troubleshooting#generated-mock-does-not-compile]].
+
+#### 'mock(_:file:line:)' is unavailable: '*A*' inherits from the externally-defined type '*B*' which needs to be declared in a supporting source file
+
+The protocol being mocked inherits from a type defined outside of the project. In order to generate valid mocking code, the inherited type needs to be defined in a [supporting source file](https://github.com/birdrides/mockingbird#supporting-source-files).
