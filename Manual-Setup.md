@@ -1,6 +1,6 @@
 ## Generate on Test Target Compilation
 
-This is the recommended manual setup approach and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
+This is the recommended approach for manually setting up Mockingbird and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
 
 ### Add Generate Mocks Build Phase
 
