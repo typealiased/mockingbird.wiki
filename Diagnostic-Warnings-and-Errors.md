@@ -13,11 +13,11 @@ The generator can output diagnostic warnings that integrate with Xcode’s build
 
 Test failures typically occur when evaluating `verify` statements and will show up in the Xcode “Test navigator” sidebar.
 
-#### Missing stubbed implementation for '*A*'
+#### Missing stubbed implementation for '`I`'
 
 A mocked method that must return a value was called without a stubbed implementation. This error is fatal and Mockingbird will try to gracefully stop the current test run without affecting other tests. Note that stubbed implementation errors will be attributed to the line where the mock was initialized, rather than the specific test case due to limitations with XCTest.
 
-#### Got *N* invocations of '*A*' but expected *M*
+#### Got `N` invocations of '`I`' but expected `M`
 
 The actual number of invocations of a method did not match the expected count. Parameterized methods must have parameter types that explicitly conform to `Equatable` or be matched with a wildcard [argument matcher](https://github.com/birdrides/mockingbird#argument-matching).
 
@@ -25,7 +25,7 @@ The actual number of invocations of a method did not match the expected count. P
 
 The recorded invocations did not pass the in order verification expectations. Due to ambiguity with which `verify` statement is actually responsible for the failure, the error is attributed to the enclosing in order block.
 
-#### Got unexpected invocations (*before*|*after*) '*A*'
+#### Got unexpected invocations (`before`|`after`) '`I`'
 
 In order verification failed for one of the optional invariants. Due to ambiguity with which expectation constraint is actually responsible for the failure, the error is attributed to the in order block.
 
@@ -33,6 +33,34 @@ In order verification failed for one of the optional invariants. Due to ambiguit
 
 Mockingbird uses availability attributes and diagnostic errors to signal when there are known issues during code generation. This differs from errors caused by a misconfigured project (or more rarely, a generator bug) where the [[generated mock does not compile|Troubleshooting#generated-mock-does-not-compile]].
 
-#### 'mock(_:file:line:)' is unavailable: '*A*' inherits from the externally-defined type '*B*' which needs to be declared in a supporting source file
+#### 'mock(_:file:line:)' is unavailable: '`M`' inherits from the externally-defined type '`T`' which needs to be declared in a supporting source file
 
 The protocol being mocked inherits from a type defined outside of the project. In order to generate valid mocking code, the inherited type needs to be defined in a [supporting source file](https://github.com/birdrides/mockingbird#supporting-source-files).
+
+#### '`M`' contains the property '`P`' that conflicts with an inherited declaration and cannot be mocked
+
+The protocol being mocked inherits conflicting properties with the same name but different types.
+
+```swift
+protocol MyBaseProtocol {
+  var aProperty: Bool { get set }
+}
+
+// Not possible to create a class that conforms to `MyProtocol`
+protocol MyProtocol: MyBaseProtocol {
+  var aProperty: Int { get set }
+}
+```
+
+#### '`M`' subclasses a type from a different module but does not declare any accessible initializers and cannot be mocked
+
+```swift
+// Defined in another module
+open class ExternalBaseClass {
+  // Internally-accessible designated initializer
+  init(with param: String) {}
+}
+
+// Class to be mocked which cannot be initialized
+class MyClass: ExternalBaseClass {}
+```
