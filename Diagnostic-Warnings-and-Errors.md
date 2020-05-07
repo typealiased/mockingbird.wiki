@@ -37,6 +37,16 @@ Mockingbird uses availability attributes and diagnostic errors to signal when th
 
 The protocol being mocked inherits from a type defined outside of the project. In order to generate valid mocking code, the inherited type needs to be defined in a [supporting source file](https://github.com/birdrides/mockingbird#supporting-source-files).
 
+```swift
+// Defined outside of the project, e.g. in a library
+protocol ExternalProtocol {
+  func aMethod()
+}
+
+// Mockingbird needs to know what `ExternalProtocol` defines
+protocol MyProtocol: ExternalProtocol {}
+```
+
 #### '`M`' contains the property '`P`' that conflicts with an inherited declaration and cannot be mocked
 
 The protocol being mocked inherits conflicting properties with the same name but different types.
