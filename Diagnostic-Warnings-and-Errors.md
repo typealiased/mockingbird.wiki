@@ -43,7 +43,7 @@ protocol ExternalProtocol {
   func aMethod()
 }
 
-// Mockingbird needs to know what `ExternalProtocol` defines
+// Need to define `ExternalProtocol` in a supporting source file
 protocol MyProtocol: ExternalProtocol {}
 ```
 
