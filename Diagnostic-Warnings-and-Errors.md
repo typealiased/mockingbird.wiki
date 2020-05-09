@@ -33,7 +33,7 @@ In order verification failed for one of the optional invariants. Due to ambiguit
 
 Mockingbird uses availability attributes and diagnostic errors to signal when there are known issues during code generation. This differs from errors caused by a misconfigured project (or more rarely, a generator bug) where the [[generated mock does not compile|Troubleshooting#generated-mock-does-not-compile]].
 
-#### 'mock(_:file:line:)' is unavailable: '`M`' inherits from the externally-defined type '`T`' which needs to be declared in a supporting source file
+#### '`M`' inherits from the externally-defined type '`T`' which needs to be declared in a supporting source file
 
 The protocol being mocked inherits from a type defined outside of the project. In order to generate valid mocking code, the inherited type needs to be defined in a [supporting source file](https://github.com/birdrides/mockingbird#supporting-source-files).
 
