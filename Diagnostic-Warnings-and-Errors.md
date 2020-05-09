@@ -40,7 +40,7 @@ The protocol being mocked inherits from a type defined outside of the project. I
 ```swift
 // Defined outside of the project, e.g. in a library
 protocol ExternalProtocol {
-  func aMethod()
+  func method()
 }
 
 // Need to define `ExternalProtocol` in a supporting source file
@@ -53,12 +53,12 @@ The protocol being mocked inherits conflicting properties with the same name but
 
 ```swift
 protocol MyBaseProtocol {
-  var aProperty: Bool { get set }
+  var property: Bool { get set }
 }
 
 // Not possible to create a class that conforms to `MyProtocol`
 protocol MyProtocol: MyBaseProtocol {
-  var aProperty: Int { get set }
+  var property: Int { get set }
 }
 ```
 
