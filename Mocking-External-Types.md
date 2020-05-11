@@ -53,7 +53,7 @@ class CarrierPigeon {
 
 ### Write Tests
 
-Assuming the same steps were applied to `URLSessionDataTask`, Mockingbird will now generate mocks that can be used to test sending a message with `CarrierPigeon`.
+After applying the same steps to `URLSessionDataTask`, we can now test sending a message with `CarrierPigeon`.
 
 ```swift
 func testSendMessage() {
