@@ -12,7 +12,7 @@ A custom parsing pipeline allows Mockingbird to handle nearly all features of Sw
 
 - [[What parts of Swift does Mockingbird support?|Elephant-in-the-Room#comparison-table]]
 - [[How fast is Mockingbird?|Performance]]
-- [[Will Swift ever include first-class support for mocking?|Elephant in the Room#first-class-mocking-support-in-swift]]
+- [[Will Swift ever include first-class support for mocking?|Elephant in the Room#waiting-for-first-class-mocking-support-in-swift]]
 
 ## Seamless Xcode Integration
 
