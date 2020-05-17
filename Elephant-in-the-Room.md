@@ -1,4 +1,4 @@
-Let’s address the “elephant in the room”: what alternatives are there to Mockingbird and how do they compare? This analysis is designed to be as objective as possible; please send me a message if something seems biased or incorrect.
+Let’s address the “elephant in the room”: What alternatives are there to Mockingbird and how do they compare? This analysis is designed to be as objective as possible; please send me a message if something seems off the mark.
 
 ## Waiting for First-Class Mocking Support in Swift
 
