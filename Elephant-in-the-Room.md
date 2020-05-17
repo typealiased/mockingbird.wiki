@@ -12,75 +12,9 @@ Based on Lattner’s response, it seems unlikely that Swift will gain powerful e
 
 ## Other Third-Party Mocking Frameworks
 
-Mocking frameworks for Swift come in a wide range in complexity, from toolkits that assist in hand writing mocks to automatic code generators. To disambiguate the space, we can separate mocking frameworks into three distinct categories.
+### Feature Comparison
 
-### Frameworks for Hand-Writing Mocks
-
-Mocks are hand-written, but some boilerplate such as storing the number of invocations or the arguments received are abstracted into a helper provided by the framework.
-
-#### Benefits
-
-- Lightweight mocking framework with few or no dependencies
-- No code generation makes it very easy to integrate into projects
-
-#### Drawbacks
-
-- Mocks require boilerplate and must be written by hand
-- Mocks can break when modifying the original mocked types
-- Developers must correctly call the framework in each mock implementation
-
-#### Examples
-
-- Mockit
-- InstantMock
-
-### Raw Mock Generators (without a Testing Framework)
-
-Mocks are generated with implementations that use properties to store data about received invocations. Another testing framework such as `XCTest` or `Quick` is then used to assert expectations.
-
-#### Benefits
-
-- Eliminates the need to write mocks by hand
-- Developers can use a testing framework that they are familiar with
-- Lowers the barrier to entry for testing and can result in developers writing more tests
-
-#### Drawbacks
-
-- Using uniquely named properties to store received invocations can result in cumbersome testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
-- General purpose testing frameworks like `XCTest` do not provide commonly used APIs found in mocking frameworks
-- Initial project setup can be non-trivial
-- Depending on the generator, build and compile times may increase
-
-#### Examples
-
-- Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”
-- Mockolo
-
-### Mock Generators with a Testing Framework
-
-Mocks are generated with implementations that use a custom testing framework to store data about received invocations and verify expectations.
-
-#### Benefits
-
-- Eliminates the need to write mocks by hand
-- Abstracts away testing boilerplate into clear and expressive APIs for mocking, stubbing, and verification
-- Lowers the barrier to entry for testing and can result in developers writing more tests
-
-#### Drawbacks
-
-- Initial project setup can be non-trivial
-- Depending on the generator, build and compile times may increase
-- There is a learning curve and additional complexity when using a custom testing framework
-
-#### Examples
-
-- Mockingbird
-- Cuckoo
-- SwiftyMocky
-
-## Feature Comparison
-
-Using a mock generator with a testing framework seems to make the most sense given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
+Using a mock generator with a testing framework seems to make [the most sense](#types-of-mocking-frameworks) given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
 
 - ✅ = Full support
 - ✴️ = Partial support (significant known limitations or issues)
@@ -133,3 +67,75 @@ Using a mock generator with a testing framework seems to make the most sense giv
 \* See [[Opinionated Design Choices|Opinionated Design Choices#dont-spy-on-me]] for more information
 
 † Relies on specifying all source files as inputs to the Run Script Phase
+
+### Types of Mocking Frameworks
+
+Mocking frameworks for Swift can vary significantly in scope and features. To disambiguate the space, we can separate mocking frameworks into three distinct categories.
+
+1. [Toolkits for Hand-Writing Mocks](#toolkits-for-hand-writing-mocks)
+2. [Standalone Mock Generators](#standalone-mock-generators)
+3. [Mock Generators with a Testing Framework](#mock-generators-with-a-testing-framework)
+
+### Toolkits for Hand-Writing Mocks
+
+Mocks are hand-written, but some boilerplate such as storing the number of invocations or the arguments received are abstracted into a helper provided by the framework.
+
+#### Benefits
+
+- Lightweight mocking framework with few or no dependencies
+- No code generation makes it very easy to integrate into projects
+
+#### Drawbacks
+
+- Mocks require boilerplate and must be written by hand
+- Mocks can break when modifying the original mocked types
+- Developers must correctly call the framework in each mock implementation
+
+#### Examples
+
+- Mockit
+- InstantMock
+
+### Standalone Mock Generators
+
+Mocks are generated with implementations that use properties to store data about received invocations. Another testing framework such as `XCTest` or `Quick` is then used to assert expectations.
+
+#### Benefits
+
+- Eliminates the need to write mocks by hand
+- Developers can use a testing framework that they are familiar with
+- Lowers the barrier to entry for testing and can result in developers writing more tests
+
+#### Drawbacks
+
+- Using uniquely named properties to store received invocations can result in cumbersome testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
+- General purpose testing frameworks like `XCTest` do not provide commonly used APIs found in mocking frameworks
+- Initial project setup can be non-trivial
+- Depending on the generator, build and compile times may increase
+
+#### Examples
+
+- Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”
+- Mockolo
+
+### Mock Generators with a Testing Framework
+
+Mocks are generated with implementations that use a custom testing framework to store data about received invocations and verify expectations.
+
+#### Benefits
+
+- Eliminates the need to write mocks by hand
+- Abstracts away testing boilerplate into clear and expressive APIs for mocking, stubbing, and verification
+- Lowers the barrier to entry for testing and can result in developers writing more tests
+
+#### Drawbacks
+
+- Initial project setup can be non-trivial
+- Depending on the generator, build and compile times may increase
+- There is a learning curve and additional complexity when using a custom testing framework
+
+#### Examples
+
+- Mockingbird
+- Cuckoo
+- SwiftyMocky
