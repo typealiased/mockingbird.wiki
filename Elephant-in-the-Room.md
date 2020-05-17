@@ -83,7 +83,7 @@ Mocks are hand-written, but some boilerplate such as storing the number of invoc
 #### Benefits
 
 - Lightweight mocking framework with few or no dependencies
-- No code generation makes it very easy to integrate into projects
+- Lack of code generation makes it very easy to integrate into projects
 
 #### Drawbacks
 
