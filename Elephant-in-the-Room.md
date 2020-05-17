@@ -40,7 +40,7 @@ Mocks are generated with implementations that use properties to store data about
 
 #### Benefits
 
-- Eliminates the need to write mocks by hand which is time consuming and brittle when refactoring
+- Eliminates the need to write mocks by hand
 - Developers can use a testing framework that they are familiar with
 - Lowers the barrier to entry for testing and can result in developers writing more tests
 
@@ -62,7 +62,7 @@ Mocks are generated with implementations that use a custom testing framework to 
 
 #### Benefits
 
-- Eliminates the need to write mocks by hand which is time consuming and brittle when refactoring
+- Eliminates the need to write mocks by hand
 - Abstracts away testing boilerplate into clear and expressive APIs for mocking, stubbing, and verification
 - Lowers the barrier to entry for testing and can result in developers writing more tests
 
