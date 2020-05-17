@@ -1,4 +1,4 @@
-Although Swift has come a long way since its debut in 2014, tests largely still rely on “artisanal” hand-written mocks swimming in boilerplate and coupled to production code. Mockingbird aims to change this by providing an automated solution that is easy to set up, low maintenance, and mostly Just Works™.
+Although Swift has come a long way since its debut in 2014, tests largely still rely on “artisanal” hand-written mocks coupled to production code. Mockingbird aims to change this by providing an automated solution that is easy to set up, low maintenance, and mostly Just Works™.
 
 ## Principle #1: Automate All The Things
 
