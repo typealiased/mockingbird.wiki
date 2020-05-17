@@ -70,7 +70,7 @@ Using a mock generator with a testing framework seems to make [the most sense](#
 
 ### Types of Mocking Frameworks
 
-Mocking frameworks for Swift can vary significantly in scope and features. To disambiguate the space, we can separate mocking frameworks into three distinct categories.
+Mocking frameworks for Swift can vary significantly in scope and features. To disambiguate the space, we define three distinct categories.
 
 1. [Toolkits for Hand-Writing Mocks](#toolkits-for-hand-writing-mocks)
 2. [Standalone Mock Generators](#standalone-mock-generators)
