@@ -108,7 +108,7 @@ Mocks are generated with implementations that use properties to store data about
 
 #### Drawbacks
 
-- Using uniquely named properties to store received invocations can result in cumbersome testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
+- Using uniquely named properties to store received invocations can result in cumbersome, non-“Swifty” testing code such as `XCTAssertEqual(myMock.invokedDataTaskWithRequestCompletionHandlerParameters.request, expectedRequest)`
 - General purpose testing frameworks like `XCTest` do not provide commonly used APIs found in mocking frameworks
 - Initial project setup can be non-trivial
 - Depending on the generator, build and compile times may increase
