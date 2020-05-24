@@ -66,7 +66,7 @@ Hover over or long press items marked with † for additional information.
 | Source File Exclusion | ✅ | ✅ | ✅ |
 | Generated Output Caching | ✅ | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") |
 
-\* See [[Opinionated Design Choices|Opinionated Design Choices#dont-spy-on-me]] for more information
+\* See [[Opinionated Design Choices|Opinionated Design Choices]] for more information
 
 ### Types of Mocking Frameworks
 
