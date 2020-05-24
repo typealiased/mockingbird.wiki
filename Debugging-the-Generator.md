@@ -10,6 +10,6 @@ Find the log message for `Run custom shell script 'Generate Mockingbird Mocks'` 
 
 ## Check the Configured Build Phase
 
-Open the Build Settings for the test target and expand the build phase named “Generate Mockingbird Mocks.” To increase the log verbosity, specify `--verbose`, making sure to include the preceding `\` on the line above.
+Open the Build Settings for the test target and expand the build phase named “Generate Mockingbird Mocks.” To increase the log verbosity, specify `--verbose`, making sure to include the preceding `\` on the line above. You can also specify `--diagnostic all` to output all [[generator diagnostic warnings|Diagnostic Warnings and Errors#diagnostic-warnings]].
 
 [[images/Debugging-the-Generator/add-verbose.png]]
