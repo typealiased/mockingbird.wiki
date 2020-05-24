@@ -5,17 +5,9 @@ Common problems and fixes. Need help? Join the [Slack channel](https://slofile.c
 
 Mocks are generated when the test target is built and run. Run tests once and check that generated mock files appear in `$(SRCROOT)/MockingbirdMocks` and are not empty. If nothing is generated or the files contain no mocks then something is wrong with the installation. See [[Debugging the Generator|Debugging-the-Generator]] for more information.
 
-## Generated mock does not compile
+## Compiler error in generated mock file
 
-Ensure that the project has [supporting source files](#supporting-source-files). Common compiler errors from not having supporting source files:
-
-- `MyTypeMock` does not conform to protocol `NSObjectProtocol`
-- Superclass must appear first in the inheritance clause
-- `Type` can only be used as a generic constraint because it has `Self` or associated type requirements
-
-If there are supporting source files and the error is related to inheritance, you may need to add a new supporting source file with definitions for the inherited type.
-
-If the issue is unrelated to inheritance, you may have found a [[generator bug|Debugging-the-Generator]]. If all else fails, [exclude the problematic source file](#excluding-files) and [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose).
+You may have found a (rare) generator bug. Try [[debugging the generator|Debugging the Generator]], [excluding the problematic source file](#excluding-files), or [filing an issue](https://github.com/birdrides/mockingbird/issues/new/choose).
 
 ## Supporting source files do not compile
 
@@ -25,9 +17,9 @@ Supporting source files should not be imported into Xcode. If you want to use Xc
 
 Please see [[Mocking External Types|Mocking External Types]] for details and best practices.
 
-## Editor placeholder in source file warning
+## Trying to mock a type shows a compiler error
 
-Generated mocks will contain the editor placeholder `__UnknownType__` for types that could not be inferred. Help the generator by adding [explicit type annotations](https://docs.swift.org/swift-book/ReferenceManual/Types.html#ID446) to the definition.
+The most common issue is not having a [[supporting source file|Supporting Source Files]] for an external type that the mock inherits. See [[Diagnostic Warnings and Errors|Diagnostic-Warnings-and-Errors#compile-time-generator-errors]] for a complete list of errors and how to resolve them.
 
 ## Cannot call stubbing or verification functions
 
