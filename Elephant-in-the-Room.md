@@ -20,6 +20,8 @@ Using a mock generator with a testing framework seems to make [the most sense](#
 - ✴️ = Partial support (significant known limitations or issues)
 - ❌ = No support
 
+Hover over or long press items marked with † for additional information.
+
 |  | Mockingbird | Cuckoo | SwiftyMocky |
 | --- | --- | --- | --- |
 | Protocol Mocks | ✅ | ✅ | ✅ |
@@ -38,23 +40,23 @@ Using a mock generator with a testing framework seems to make [the most sense](#
 | Stub Returning Value | ✅ | ✅ | ✅ |
 | Stub Throwing Errors | ✅ | ✅ | ✅ |
 | Stub Parameterized Implementation | ✅ | ✅ | ✅ |
-| Stub Original Implementation (Spy) | ❌* | ✅ | ❌ |
+| Stub Original Implementation (Spy) | [❌*](# "Intentional omission, see Opinionated Design Choices for more information") | ✅ | ❌ |
 | Stub Sequence of Values | ✅ | ✅ | ✅ |
 | | | | |
-| Protocol Level Generics | ✅ | ✴️ | ✴️ |
-| Class Level Generics | ✅ | ✴️ | ❌ |
+| Protocol Level Generics | ✅ | [✴️†](# "Issues with class constrained protocols, associated types, generic where clauses, and inheritance") | [✴️†](# "Issues with class constrained protocols, associated types, generic where clauses, and inheritance") |
+| Class Level Generics | ✅ | [✴️†](# "Issues with inherited type specialization") | ❌ |
 | Function Level Generics | ✅ | ✅ | ✅ |
 | Subscript Generics | ✅ | ❌ | ✅ |
 | | | | |
 | Nested Classes | ✅ | ❌ | ❌ |
 | Type Aliasing | ✅ | ✅ | ✅ |
-| Fully-Qualified Type References | ✅ | ❌ | ❌ |
+| Fully-Qualified Type References | ✅ | [❌†](# "Generates ambiguous type references for imported types that can result in compilation errors") | [❌†](# "Generates ambiguous type references for imported types that can result in compilation errors") |
 | Compilation Conditions | ✅ | ❌ | ❌ |
 | | | | |
 | Exact Value Argument Matching | ✅ | ✅ | ✅ |
 | Wildcard Value Argument Matching | ✅ | ✅ | ✅ |
 | | | | |
-| Relaxed Mocks / Default Return Values | ✅ | ✅ | ✅ |
+| Relaxed Stubbing / Default Values | ✅ | [✴️†](# "Unable to register default values for generic types with wildcard specializations") | ❌ |
 | In Order Verification | ✅ | ❌ | ❌ |
 | Asynchronous Verification | ✅ | ❌ | ❌ |
 | Thread-Safe Testing | ✅ | ❌ | ❌ |
@@ -62,11 +64,9 @@ Using a mock generator with a testing framework seems to make [the most sense](#
 | | | | |
 | Automatic Source File Discovery | ✅ | ❌ | ❌ |
 | Source File Exclusion | ✅ | ✅ | ✅ |
-| Generated Output Caching | ✅ | ✅† | ✅† |
+| Generated Output Caching | ✅ | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") |
 
 \* See [[Opinionated Design Choices|Opinionated Design Choices#dont-spy-on-me]] for more information
-
-† Relies on specifying all source files as inputs to the Run Script Phase
 
 ### Types of Mocking Frameworks
 
