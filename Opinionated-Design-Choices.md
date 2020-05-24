@@ -23,7 +23,7 @@ When evaluating this syntax, we asked ourselves a few questions:
 
 Taking everything into account, we decided to go with the stubbing operator you see today.
 
-## Don’t Spy on Me
+## I Spy an Anti-Pattern
 
 Partial mocks, or spies in Mockito terminology, allows mocks to forward certain invocations to a real instance of the object. Mockingbird does not support spies and there is no current plan to add that functionality.
 
