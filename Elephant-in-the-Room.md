@@ -40,6 +40,7 @@ Hover over or long press items marked with † for additional information.
 | Stub Returning Value | ✅ | ✅ | ✅ |
 | Stub Throwing Errors | ✅ | ✅ | ✅ |
 | Stub Parameterized Implementation | ✅ | ✅ | ✅ |
+| Stub Inout Parameters | ✅ | ❌ | ✅ |
 | Stub Original Implementation (Spy) | [❌*](# "Intentional omission, see Opinionated Design Choices for more information") | ✅ | ❌ |
 | Stub Sequence of Values | ✅ | ✅ | ✅ |
 | | | | |
