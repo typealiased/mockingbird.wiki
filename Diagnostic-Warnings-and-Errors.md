@@ -17,7 +17,7 @@ Test failures typically occur when evaluating `verify` statements and will show 
 
 A mocked method that must return a value was called without a stubbed implementation. This error is fatal and Mockingbird will try to gracefully stop the current test run without affecting other tests. Note that stubbed implementation errors will be attributed to the line where the mock was initialized, rather than the specific test case due to limitations with XCTest.
 
-#### Got `N` invocations of '`I`' but expected `M`
+#### Got `X` invocations of '`I`' but expected `Y`
 
 The actual number of invocations of a method did not match the expected count. Parameterized methods must have parameter types that explicitly conform to `Equatable` or be matched with a wildcard [argument matcher](https://github.com/birdrides/mockingbird#argument-matching).
 
