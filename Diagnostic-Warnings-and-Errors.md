@@ -62,7 +62,19 @@ protocol MyProtocol: MyBaseProtocol {
 }
 ```
 
+#### '`M`' does not declare any accessible designated initializers and cannot be mocked
+
+Change the existing designated initializer or add a new designated initializer with `internal` or higher accessibility.
+
+```swift
+class MyClass {
+  private init() {}
+}
+```
+
 #### '`M`' subclasses a type from a different module but does not declare any accessible initializers and cannot be mocked
+
+Add a designated initializer in the mocked class type or change the externally-inherited initializers to have `public` or `open` accessibility.
 
 ```swift
 // Defined in another module
