@@ -1,7 +1,6 @@
 Mockingbird relies on parsing source files to generate mocked methods and properties. However, external types defined outside of your project such as in a system framework or CocoaPods dependency cannot be parsed directly.
 
-Supporting source files allow you to provide external sources to the generator so that it can resolve inherited methods and properties correctly. Note that it does not allow you to
-[[generate mocks for external types|Mocking-External-Types]].
+Supporting source files allow you to provide external sources to the generator so that it can resolve inherited methods and properties correctly. Note that it does not allow you to [[generate mocks for external types|Mocking-External-Types]].
 
 ### Starter Pack
 
