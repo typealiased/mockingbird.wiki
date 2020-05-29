@@ -3,7 +3,7 @@ Common problems and fixes. Need help? Join the [Slack channel](https://slofile.c
 
 ## Mocks don’t exist or are out of date 
 
-Mocks are generated when the test target is built and run. Run tests once and check that generated mock files appear in `$(SRCROOT)/MockingbirdMocks` and are not empty. If nothing is generated or the files contain no mocks then something is wrong with the installation. See [[Debugging the Generator|Debugging-the-Generator]] for more information.
+Mocks are generated when the test target is built. Build for testing (⇧⌘U) or run any test case (⌘U) and check that generated mock files appear in `$(SRCROOT)/MockingbirdMocks` and are not empty. If nothing is generated or the files contain no mocks then something is wrong with the installation. See [[Debugging the Generator|Debugging-the-Generator]] for more information.
 
 ## Compiler error in generated mock file
 
