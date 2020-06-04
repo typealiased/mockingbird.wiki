@@ -20,14 +20,14 @@ public protocol StorageDelegate: AnyObject {
   func store(item: Any)
 }
 
-// Inherits from an external type
+// Defined in `BirdApp`
 protocol BirdBrain: StorageDelegate {}
 ```
 
-In order to generate a mock for `BirdBrain`, the definition for `StorageDelegate` should be copied into a supporting source file. A good place might be `MockingbirdSupport/LossyStorage/StorageDelegate.swift`. File names are arbitrary, but the parent directory must have the same name as the module declaring the external type.
+In order to generate a mock for `BirdBrain`, the definition for `StorageDelegate` should be copied into a supporting source file. A good place might be `MockingbirdSupport/StorageFramework/StorageDelegate.swift`. File names are arbitrary, but the parent directory must have the same name as the module declaring the external type.
 
 ```swift
-// Copied into `MockingbirdSupport/LossyStorage/StorageDelegate.swift`
+// Copied into `MockingbirdSupport/StorageFramework/StorageDelegate.swift`
 public protocol StorageDelegate: AnyObject {
   func store(item: Any)
 }
