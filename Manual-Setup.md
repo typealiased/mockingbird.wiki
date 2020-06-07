@@ -1,8 +1,18 @@
-## Generate on Test Target Compilation
+## Integration Tips
+
+### Pin the Binary
+
+For consistent versioning, consider pinning the CLI such as by checking the binary into your repository or downloading it from an artifact provider. Our current release cycle is on a 1 month cadence which means that binaries do not change very often.
+
+- **CocoaPods:** Use the binary downloaded as part of the pod install process under `Pods/MockingbirdFramework/mockingbird`
+- **Carthage:** Check the binary into your repository or run `make download` in `Carthage/Checkouts/mockingbird` whenever resolving Carthage dependencies
+- **Swift Package Manager:** Check the binary into your repository
+
+## Generating Mocks on Test Target Compilation
 
 This is the recommended approach for manually setting up Mockingbird and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
 
-### Add Generate Mocks Build Phase
+### 1. Add build phase to generate mocks
 
 First, add a new Run Script Phase to your unit test target before the Compile Sources phase. Specify the source targets that should generate mocks as arguments and include other [generator options](https://github.com/birdrides/mockingbird#generate) as needed.
 
@@ -13,11 +23,11 @@ set -e
 mockingbird generate --targets Bird BirdManagers
 ```
 
-### Include Generated Mock Files
+### 2. Include generated mock files
 
 Run any test to generate the initial `.generated.swift` mock files. By default, Mockingbird will output mock files for each source target into the `$(SRCROOT)/MockingbirdMocks` directory. Add all generated mock files to your unit test target sources.
 
-### Enforce Build Phase Ordering
+### 3. Enforce build phase ordering
 
 This step is optional but highly recommended. For parallelized builds, Xcode will run the generate mocks build phase asynchronously to compiling the unit test target. This can lead to a race condition and build failures if source compilation starts before the mock files are generated.
 
@@ -48,9 +58,9 @@ Finally, add each generated mock file to the _output_ files of the generate mock
 
 [[images/Manual-Setup/generate-mockingbird-mocks.png]]
 
-## Generate on Source Target Compilation
+## Generating Mocks on Source Target Compilation
 
-This is the easier of the two manual integration methods, but might cause slower builds for non test targets.
+This is the easiest manual integration method, but disables optimizations that could cause slower builds for source targets.
 
 First, add new Run Script Phases to each source target that should generate mocks. Include other [generator options](https://github.com/birdrides/mockingbird#generate) as needed.
 
@@ -61,4 +71,4 @@ set -e
 mockingbird generate
 ```
 
-Build each source target to generate the `.generated.swift` mock files. By default, Mockingbird will output mock files for each source target into the `$(SRCROOT)/MockingbirdMocks` directory. Add each generated mock file to your test target sources.
+Build each source target to generate the `.generated.swift` mock files. By default Mockingbird will output mock files for each source target into the `$(SRCROOT)/MockingbirdMocks` directory. Finally, add each generated mock file to your test target sources.
