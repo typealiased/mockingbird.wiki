@@ -33,8 +33,8 @@ Hover over or long press items marked with † for additional information.
 | | | | |
 | Mock Methods | ✅ | ✅ | ✅ |
 | Mock Properties | ✅ | ✅ | ✅ |
-| Mock Static Methods | ✅ | ✅ | ✅ |
-| Mock Static Properties | ✅ | ✅ | ✅ |
+| Mock Static Methods | ✅ | ❌ | ✅ |
+| Mock Static Properties | ✅ | ❌ | ✅ |
 | Mock Subscripts | ✅ | ❌ | ✅ |
 | | | | |
 | Stub Returning Value | ✅ | ✅ | ✅ |
