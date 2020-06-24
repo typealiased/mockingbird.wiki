@@ -6,7 +6,7 @@ Supporting source files allow you to provide external sources to the generator s
 
 Download the starter supporting source files for basic compatibility with the Swift standard library and common system frameworks. Note that supporting source files should not be imported into Xcode or added to any targets.
 
-```bash
+```console
 $ cd /path/to/project
 $ mockingbird download starter-pack
 ```
