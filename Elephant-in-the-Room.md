@@ -26,6 +26,8 @@ Hover over or long press items marked with † for additional information.
 | --- | --- | --- | --- |
 | Protocol Mocks | ✅ | ✅ | ✅ |
 | Class Mocks | ✅ | ✅ | ❌ |
+| Partial Mocks (Spy) | [❌*](# "Intentional omission, see Opinionated Design Choices for more information") | ✅ | ❌ |
+| Objective-C Mocks | [❌†](# "Unable to mock types written in Objective-C") | ✅ | [❌†](# "Unable to mock types written in Objective-C") |
 | | | | |
 | Protocol Inheritance | ✅ | ✅ | ✅ |
 | Class Inheritance | ✅ | ✅ | ❌ |
@@ -42,7 +44,6 @@ Hover over or long press items marked with † for additional information.
 | Stub Parameterized Implementation | ✅ | ✅ | ✅ |
 | Stub Variadic Parameters | ✅ | ❌ | ❌ |
 | Stub Inout Parameters | ✅ | ❌ | ✅ |
-| Stub Original Implementation (Spy) | [❌*](# "Intentional omission, see Opinionated Design Choices for more information") | ✅ | ❌ |
 | Stub Sequence of Values | ✅ | ✅ | ✅ |
 | | | | |
 | Protocol Level Generics | ✅ | [✴️†](# "Issues with class constrained protocols, associated types, generic where clauses, and inheritance") | [✴️†](# "Issues with class constrained protocols, associated types, generic where clauses, and inheritance") |
