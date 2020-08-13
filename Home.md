@@ -28,4 +28,3 @@ Although Mockingbird takes some inspiration from [Mockito](https://site.mockito.
 
 - [[What kind of errors does Mockingbird emit for test failures?|Diagnostic-Warnings-and-Errors]]
 - [[Do I need to write boilerplate for methods with non-primitive parameter types?|Design-Principles-and-Motivations#principle-3-small-details-matter]]
-- [[What’s with the squiggly arrow stubbing operator?|Opinionated-Design-Choices#one-operator-to-rule-them-all]]
