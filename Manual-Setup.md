@@ -110,7 +110,7 @@ Mockingbird 0.16 and later supports parsing a JSON project description instead o
 
 To use a project description when running the generator, provide it as a file path in the `--project` option and optionally provide a host test target with the `--testbundle` option to enable [thunk stubs](https://github.com/birdrides/mockingbird#thunk-stubs).
 
-```console
+```bash
 mockingbird generate \
   --target MyLibrary \
   --testbundle MyLibraryTests \
