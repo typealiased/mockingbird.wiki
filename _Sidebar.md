@@ -14,11 +14,11 @@
 
 [[Linking Test Targets]]
 
-[[Supporting Source Files]]
-
 ## Usage
 
 [[Mocking External Types]]
+
+[[Supporting Source Files]]
 
 ## Contributing
 
