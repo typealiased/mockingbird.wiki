@@ -62,3 +62,57 @@ mockingbird generate
 ```
 
 Build each source target to generate the `.generated.swift` mock files. By default Mockingbird will output mock files for each source target into the `$(SRCROOT)/MockingbirdMocks` directory. Finally, add each generated mock file to your test target sources.
+
+## Generating Mocks for Non-Xcode Projects
+
+Mockingbird 0.16 and later supports parsing a JSON project description instead of an `.xcodeproj` file. This is particularly useful for custom build systems that don’t rely on Xcode such as Buck or Bazel. The JSON project description should contain both source and test targets and is compatible with the output from `$ swift package describe --type JSON`.
+
+```json
+{
+  "targets": [
+    {
+      "name": "MyLibrary",
+      "type": "library",
+      "path": "/path/to/my-library",
+      "dependencies": [],
+      "sources": [
+        "SourceFileA.swift",
+        "SourceFileB.swift"
+      ]
+    },
+    {
+      "name": "MyOtherLibrary",
+      "type": "library",
+      "path": "/path/to/my-other-library",
+      "dependencies": [
+        "MyLibrary"
+      ],
+      "sources": [
+        "SourceFileA.swift",
+        "SourceFileB.swift"
+      ]
+    },
+    {
+      "name": "MyLibraryTests",
+      "type": "test",
+      "path": "/path/to/my-library-tests",
+      "dependencies": [
+        "MyLibrary"
+      ],
+      "sources": [
+        "SourceFileA.swift",
+        "SourceFileB.swift"
+      ]
+    }
+  ]
+}
+```
+
+To use a project description when running the generator, provide it as a file path in the `--project` option and optionally provide a host test target with the `--testbundle` option to enable [thunk stubs](https://github.com/birdrides/mockingbird#thunk-stubs).
+
+```console
+mockingbird generate \
+  --target MyLibrary \
+  --testbundle MyLibraryTests \
+  --project /path/to/project-desc.json
+```
