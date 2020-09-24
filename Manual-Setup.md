@@ -1,15 +1,3 @@
-## Integration Tips
-
-### Pin the Binary
-
-For consistent versioning, consider pinning the CLI such as by checking the binary into your repository or downloading it from an artifact provider. Mockingbird releases are on a 1 month cadence which means that binaries do not change very often.
-
-- **CocoaPods:** Use the binary downloaded as part of the pod install process under `Pods/MockingbirdFramework/mockingbird`
-- **Carthage:** Check the binary into your repository or run `make download` in `Carthage/Checkouts/mockingbird` whenever resolving Carthage dependencies
-- **Swift Package Manager:** Check the binary into your repository
-
-To use a specific binary to generate mocks, edit the installed build phase or run the install command from the checked-in binary, e.g. `$ /path/to/mockingbird install`.
-
 ## Generating Mocks on Test Target Compilation
 
 This is the recommended approach for manually setting up Mockingbird and is what `mockingbird install` does under the hood. In most cases you should be using the installer, but please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
