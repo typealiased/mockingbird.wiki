@@ -2,13 +2,15 @@ Various workflows for making local changes to the Mockingbird source code. This 
 
 ## Environment Setup
 
-1. Run `$ make setup-project` to resolve SPM dependencies and load preset Xcode schemes
-2. Open `Mockingbird.xcodeproj` in Xcode 11.4.0 or higher
+1. Clone the repository `$ git clone https://github.com/birdrides/mockingbird --recursive`
+2. Run `$ make bootstrap` to resolve SPM dependencies and load preset Xcode schemes
+3. Open `Mockingbird.xcodeproj` in Xcode 11.6.0 or later
 
-## Building the CLI or Framework from Source
+## Building from Source
 
-1. Ensure the environment is set up, if not run `$ make setup-project`
-2. Run `$ make release` which produces an unsigned portable archive of the CLI and frameworks at `./Mockingbird.zip`
+Run `$ make release` to produce an unsigned portable archive of the CLI and frameworks at `./Mockingbird.zip`.
+
+To create a CI safe binary, run `$ USE_RELATIVE_RPATH=1 make release` instead.
 
 ## Adding an End-to-End Test Case
 
