@@ -7,7 +7,7 @@ Pinning the CLI binary is important to ensure version compatibility between the 
 
 ## CI Safe Binaries
 
-Certain environments restrict write access to system folders used by Mockingbird such as `/var/tmp`. For fully hermetic builds, you can use the release flavors marked as “CI safe.” Note that when pinning CI safe binaries, you should always keep them in a versioned directory, e.g. `/ThirdParty/Mockingbird/bin/0.15.0/mockingbird`.
+Certain environments restrict write access to system folders used by Mockingbird such as `/var/tmp`. For fully hermetic builds, you can use the release flavors marked as “CI safe.” Note that when pinning CI safe binaries, you should always keep them in a versioned directory, e.g. `Vendor/Mockingbird/bin/0.15.0/mockingbird`.
 
 ## Source Control Exclusion
 
