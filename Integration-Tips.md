@@ -11,9 +11,9 @@ Certain environments restrict write access to system folders used by Mockingbird
 
 ## Source Control Exclusion
 
-For most projects, we recommend excluding the following generated code and caches from source control to prevent merge conflicts.
+For most projects, we recommend excluding the following generated code, assets, and caches from source control to prevent merge conflicts.
 
 - `*.generated.swift` (generated mocks)
 - `**/*.xcodeproj/MockingbirdCache/` (cache metadata for Xcode builds)
 - `.mockingbird/` (cache metadata for non-Xcode builds)
-- `**/lib _InternalSwiftSyntaxParser.dylib` (for pinned CI safe binaries)
+- `lib _InternalSwiftSyntaxParser.dylib` (for pinned CI safe binaries)
