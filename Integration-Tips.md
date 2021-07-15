@@ -5,7 +5,6 @@ For most projects, we recommend excluding the following generated code, assets, 
 - `*.generated.swift` (generated mocks)
 - `**/*.xcodeproj/MockingbirdCache/` (cache metadata for Xcode builds)
 - `.mockingbird/` (cache metadata for non-Xcode builds)
-- `lib_InternalSwiftSyntaxParser.dylib` (for pinned CI safe binaries)
 
 ## Hermetic Builds
 
