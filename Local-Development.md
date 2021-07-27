@@ -10,7 +10,7 @@ Various workflows for making local changes to the Mockingbird source code. This 
 
 Run `$ make release` to produce an unsigned portable archive of the CLI and frameworks at `./Mockingbird.zip`.
 
-To create a CI safe binary, run `$ USE_RELATIVE_RPATH=1 make release` instead.
+To create a CI safe binary, run `$ HERMETIC=1 make release` instead.
 
 ## Adding an End-to-End Test Case
 
