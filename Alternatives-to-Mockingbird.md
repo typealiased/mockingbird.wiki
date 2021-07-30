@@ -69,8 +69,6 @@ Hover over or long press items marked with † for additional information.
 | Source File Exclusion | ✅ | ✅ | ✅ |
 | Generated Output Caching | ✅ | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") |
 
-\* See [[Opinionated Design Choices|Opinionated Design Choices]] for more information
-
 ### Types of Mocking Frameworks
 
 Mocking frameworks for Swift can vary significantly in scope and features. To disambiguate the space, we define three distinct categories.
