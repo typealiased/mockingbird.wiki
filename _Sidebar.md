@@ -28,7 +28,7 @@
 
 ## Meta
 
-[[Feature Comparison]]
+[[Alternatives to Mockingbird]]
 
 [[Performance]]
 
