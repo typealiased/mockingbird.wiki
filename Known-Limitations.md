@@ -4,6 +4,8 @@ Known limitations of Mockingbird either due to Swift limitations or because the 
 - ✴️ = Not implemented
 - ❌ = Unsupported due to Swift limitations
 
+(Empty entries indicate that the feature is not applicable for mock type.)
+
 |  | Swift Protocols | Swift Classes | Swift NSObjects | Obj-C Objects |
 | --- | --- | --- | --- | --- |
 | Swift Extension w/ Method | ❌ | ❌ | ❌ | ❌ |
@@ -13,12 +15,12 @@ Known limitations of Mockingbird either due to Swift limitations or because the 
 | | | | |
 | Static Methods | ✅ | ✅ | ✴️ | ✴️ |
 | Static Properties | ✅ | ✅ | ✴️ | ✴️ |
-| Static Subscripts | ✴️ | ✴️ | ✴️ | N/A |
+| Static Subscripts | ✴️ | ✴️ | ✴️ |  |
 | | | | |
-| Superclass Forwarding | N/A | ✅ | ✅ | N/A |
+| Superclass Forwarding |   | ✅ | ✅ |   |
 | | | | |
-| Obj-C Dynamic Properties | N/A | N/A | N/A | ✴️ |
+| Obj-C Dynamic Properties |   |   |   | ✴️ |
 | | | | |
-| Swift Final Keyword | N/A | ❌ | ✅ | N/A |
-| Swift Unavailable Method | ✴️ | ✴️ | ✴️ | N/A |
-| Swift Unavailable Property | ✴️ | ✴️ | ✴️ | N/A |
+| Swift Final Keyword |   | ❌ | ✅ |   |
+| Swift Unavailable Method | ✴️ | ✴️ | ✴️ |   |
+| Swift Unavailable Property | ✴️ | ✴️ | ✴️ |   |
