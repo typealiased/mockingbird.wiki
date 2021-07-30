@@ -1,7 +1,7 @@
 Known limitations of Mockingbird either due to Swift limitations or because the feature has not yet been implemented.
 
 - ✅ = Supported
-- ✴️ = Unsupported
+- ✴️ = Not implemented
 - ❌ = Unsupported due to Swift limitations
 
 |  | Swift Protocols | Swift Classes | Swift NSObjects | Obj-C Objects |
