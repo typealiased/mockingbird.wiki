@@ -10,9 +10,9 @@ Read more about Mockingbird’s [[design principles and motivations|Design-Princ
 
 A custom parsing pipeline allows Mockingbird to handle nearly all features of Swift without any code modifications and minimal impact to build times.
 
-- [[What parts of Swift does Mockingbird support?|Elephant-in-the-Room#feature-comparison]]
+- [[What parts of Swift does Mockingbird support?|Alternatives-to-Mockingbird#feature-comparison]]
 - [[How fast is Mockingbird?|Performance]]
-- [[Will Swift ever include first-class support for mocking?|Elephant in the Room#waiting-for-first-class-mocking-support-in-swift]]
+- [[Will Swift ever include first-class support for mocking?|Alternatives-to-Mockingbird#waiting-for-first-class-mocking-support-in-swift]]
 
 ## Seamless Xcode Integration
 
