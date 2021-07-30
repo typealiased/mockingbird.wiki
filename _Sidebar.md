@@ -28,7 +28,7 @@
 
 ## Meta
 
-[[Elephant in the Room]]
+[[Feature Comparison]]
 
 [[Performance]]
 
