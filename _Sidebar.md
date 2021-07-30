@@ -20,6 +20,8 @@
 
 [[Supporting Source Files]]
 
+[[Known Limitations]]
+
 ## Contributing
 
 [[Local Development]]
