@@ -18,4 +18,7 @@ Known limitations of Mockingbird either due to Swift limitations or because the 
 | Superclass Forwarding | N/A | ✅ | ✅ | N/A |
 | | | | |
 | Obj-C Dynamic Properties | N/A | N/A | N/A | ✴️ |
+| | | | |
 | Swift Final Keyword | N/A | ❌ | ✅ | N/A |
+| Swift Unavailable Method | ✴️ | ✴️ | ✴️ | N/A |
+| Swift Unavailable Property | ✴️ | ✴️ | ✴️ | N/A |
