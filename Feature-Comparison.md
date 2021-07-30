@@ -1,4 +1,4 @@
-Let’s address the “elephant in the room”: What alternatives are there to Mockingbird and how do they compare? This analysis is designed to be as objective as possible; please send me a message if something seems off the mark.
+An objective analysis of some alternatives to Mockingbird and how they compare.
 
 ## Waiting for First-Class Mocking Support in Swift
 
@@ -26,8 +26,8 @@ Hover over or long press items marked with † for additional information.
 | --- | --- | --- | --- |
 | Protocol Mocks | ✅ | ✅ | ✅ |
 | Class Mocks | ✅ | ✅ | ❌ |
-| Partial Mocks (Spy) | [❌*](# "Intentional omission, see Opinionated Design Choices for more information") | ✅ | ❌ |
-| Objective-C Mocks | [❌†](# "Unable to mock types written in Objective-C") | ✅ | [❌†](# "Unable to mock types written in Objective-C") |
+| Partial Mocks (Spy) | ✅ (v0.18) | ✅ | ❌ |
+| Objective-C Mocks | ✅ (v0.18) | ✅ | [❌†](# "Unable to mock types written in Objective-C") |
 | | | | |
 | Protocol Inheritance | ✅ | ✅ | ✅ |
 | Class Inheritance | ✅ | ✅ | ❌ |
