@@ -17,6 +17,7 @@ Known limitations of Mockingbird either due to Swift limitations or because the 
 | Static Properties | ✅ | ✅ | ✴️ | ✴️ |
 | Static Subscripts | ✴️ | ✴️ | ✴️ |  |
 | | | | |
+| Parameterless Initialization | ✅ | ❌ | ✅ | ✅ |
 | Superclass Forwarding |   | ✅ | ✅ |   |
 | | | | |
 | Obj-C Dynamic Properties |   |   |   | ✴️ |
