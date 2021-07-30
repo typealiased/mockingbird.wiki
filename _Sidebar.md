@@ -32,6 +32,4 @@
 
 [[Performance]]
 
-[[Opinionated Design Choices]]
-
 [[Code Signing]]
