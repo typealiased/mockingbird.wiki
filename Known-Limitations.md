@@ -6,7 +6,7 @@ Known limitations of Mockingbird either due to Swift limitations or because the 
 
 (Empty entries indicate that the feature is not applicable for mock type.)
 
-|  | Swift Protocols | Swift Classes | Swift NSObjects | Obj-C Objects |
+|  | Swift Protocols | Swift Classes | @objc Swift Classes | Obj-C Objects |
 | --- | --- | --- | --- | --- |
 | Swift Extension w/ Method | ❌ | ❌ | ❌ | ❌ |
 | Swift Extension w/ Property | ❌ | ❌ | ❌ | ❌ |
