@@ -38,7 +38,7 @@ If using the launcher is not an option, a quick and dirty approach is to check t
 <details>
 <summary><b>Option A: Customize a test target preconfigured with <code>mockingbird install</code></b></summary>
 
-Open the Build Phases for the configured test target and expand the `Generate Mockingbird Mocks` phase. See the [available generator options](https://github.com/birdrides/mockingbird#generate) for more information.
+Follow the [installation instructions](https://github.com/birdrides/mockingbird#installation). Then open the Build Phases for the configured test target and expand the `Generate Mockingbird Mocks` phase. The generator uses sane defaults, but you can pass various options to customize its behavior as needed. Please see the [available generator options](https://github.com/birdrides/mockingbird#generate) for more information.
 
 </details>
 
