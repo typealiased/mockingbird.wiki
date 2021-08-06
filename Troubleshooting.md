@@ -7,7 +7,7 @@ Mocks are generated when the test target is built. Build for testing (⇧⌘U) o
 
 ## Compiler error in generated mock file
 
-You may have found a (rare) generator bug. Try [[debugging the generator|Debugging the Generator]], [excluding the problematic source file](#excluding-files), or [filing an issue](https://github.com/birdrides/mockingbird/issues/new/choose).
+You may have found a (rare) generator bug. Try [[debugging the generator|Debugging the Generator]], [excluding the problematic source file](https://github.com/birdrides/mockingbird/#excluding-files), or [filing an issue](https://github.com/birdrides/mockingbird/issues/new/choose).
 
 ## Supporting source files do not compile
 
