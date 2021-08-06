@@ -7,7 +7,7 @@ Mocks are generated when the test target is built. Build for testing (⇧⌘U) o
 
 ## The generated file contains no mocks
 
-By default, mocks are only generated for types used in your tests. (You can change this behavior by passing `stub` or `disable` to the generator `--prune` option.) Try mocking a type with `mock(SomeType.self)` and then build for testing (⇧⌘U). If no mocks appear in the generated file then something is wrong with the installation. See [[Debugging the Generator|Debugging-the-Generator]] for more information.
+By default, mocks are only generated for types used in your tests (see [Thunk Pruning](https://github.com/birdrides/mockingbird#thunk-pruning)). Try mocking a type with `mock(SomeType.self)` and then build for testing (⇧⌘U). If no mocks appear in the generated file then something is wrong with the installation. See [[Debugging the Generator|Debugging-the-Generator]] for more information.
 
 ## Compiler error in generated mock file
 
