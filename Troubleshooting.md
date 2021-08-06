@@ -43,4 +43,4 @@ Mockingbird only generates mocking code (known as thunks) for types referenced i
 
 ## Unable to stub or verify methods with parameters
 
-Ensure that all parameter types explicitly conform to `Equatable` or work when compared by reference. Note that `struct` types that implicitly conform to `Equatable` have undefined behavior. Use a wildcard [argument matcher](https://github.com/birdrides/mockingbird#argument-matching) such as `any()` or `any(where:)` to match non-equatable or implicitly equatable types.
+Ensure that all parameter types explicitly conform to `Equatable` or can be compared by reference. Note that `struct` types that _implicitly_ conform to `Equatable` have undefined behavior. Use a wildcard [argument matcher](https://github.com/birdrides/mockingbird#argument-matching) such as `any()` or `any(where:)` to match non-equatable or implicitly equatable types.
