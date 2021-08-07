@@ -69,15 +69,15 @@ Hover over or long press items marked with † for additional information.
 | Source File Exclusion | ✅ | ✅ | ✅ |
 | Generated Output Caching | ✅ | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") | [✅†](# "Relies on specifying all source files as inputs to the Run Script Phase") |
 
-### Types of Mocking Frameworks
+## Types of Mocking Frameworks
 
 Mocking frameworks for Swift can vary significantly in scope and features. To disambiguate the space, we define three distinct categories.
 
-1. [Toolkits for Hand-Writing Mocks](#toolkits-for-hand-writing-mocks)
-2. [Standalone Mock Generators](#standalone-mock-generators)
-3. [Mock Generators with a Testing Framework](#mock-generators-with-a-testing-framework)
+1. [Toolkits for Hand-Writing Mocks](#1-toolkits-for-hand-writing-mocks)
+2. [Standalone Mock Generators](#2-standalone-mock-generators)
+3. [Mock Generators with a Testing Framework](#3-mock-generators-with-a-testing-framework)
 
-### Toolkits for Hand-Writing Mocks
+### 1. Toolkits for Hand-Writing Mocks
 
 Mocks are hand-written, but some boilerplate such as storing the number of invocations or the arguments received are abstracted into a helper provided by the framework.
 
@@ -97,7 +97,7 @@ Mocks are hand-written, but some boilerplate such as storing the number of invoc
 - Mockit
 - InstantMock
 
-### Standalone Mock Generators
+### 2. Standalone Mock Generators
 
 Mocks are generated with implementations that use properties to store data about received invocations. Another testing framework such as `XCTest` or `Quick` is then used to assert expectations.
 
@@ -119,7 +119,7 @@ Mocks are generated with implementations that use properties to store data about
 - Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”
 - Mockolo
 
-### Mock Generators with a Testing Framework
+### 3. Mock Generators with a Testing Framework
 
 Mocks are generated with implementations that use a custom testing framework to store data about received invocations and verify expectations.
 
