@@ -120,7 +120,7 @@ You’ll have to run the generator as part of your workflow, likely from a helpe
 </details>
 
 <details>
-<summary><b>Option C: Manually run the generator</b></summary>
+<summary><b>Option C: Generate mocks from the command line</b></summary>
 
 The generator is a command line tool that be run manually or as part of a larger workflow. Simply call `/path/to/mockingbird generate ...` with the [available generator options](https://github.com/birdrides/mockingbird#generate).
 
