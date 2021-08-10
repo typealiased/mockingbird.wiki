@@ -4,7 +4,7 @@ Known limitations of Mockingbird either due to Swift limitations or because the 
 - ✴️ = Not implemented
 - ❌ = Unsupported due to Swift limitations
 
-(Empty entries indicate that the feature is not applicable for mock type.)
+_(Empty entries indicate that the feature is not applicable for the given mock type.)_
 
 |  | Swift Protocols | Swift Classes | @objc Swift Classes | Obj-C Objects |
 | --- | --- | --- | --- | --- |
