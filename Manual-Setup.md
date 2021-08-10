@@ -36,14 +36,7 @@ If using the launcher is not an option, a quick and dirty approach is to check t
 ## Step 2 - Run the generator
 
 <details>
-<summary><b>Option A: Customize a test target preconfigured with <code>mockingbird install</code></b></summary>
-
-Follow the [installation instructions](https://github.com/birdrides/mockingbird#installation). Then open the Build Phases for the configured test target and expand the `Generate Mockingbird Mocks` phase. The generator uses sane defaults, but you can pass various options to customize its behavior as needed. Please see the [available generator options](https://github.com/birdrides/mockingbird#generate) for more information.
-
-</details>
-
-<details>
-<summary><b>Option B: Generate mocks when building test targets</b></summary>
+<summary><b>Option A: Generate mocks when building test targets</b></summary>
 
 Generating mocks when a test target is built is how `mockingbird install` sets up projects. In most cases you can [use the installer](https://github.com/birdrides/mockingbird#installation) and then customize the preset `Generate Mockingbird Mocks` build phase. Please [file an issue](https://github.com/birdrides/mockingbird/issues/new/choose) if you have a specific use case that the installer doesn’t handle.
 
@@ -65,7 +58,7 @@ Run any test to generate the initial `.generated.swift` mock files. By default, 
 </details>
 
 <details>
-<summary><b>Option C: Generate mocks without an Xcode project</b></summary>
+<summary><b>Option B: Generate mocks without an Xcode project</b></summary>
 
 Mockingbird 0.16 and later supports parsing a JSON project description instead of an `.xcodeproj` file. This is particularly useful for custom build systems that don’t rely on Xcode such as Buck or Bazel. The JSON project description should contain both source and test targets and is compatible with the output from `$ swift package describe --type JSON` as 0.17.
 
@@ -127,7 +120,7 @@ You’ll have to run the generator as part of your workflow, likely from a helpe
 </details>
 
 <details>
-<summary><b>Option D: Manually run the generator</b></summary>
+<summary><b>Option C: Manually run the generator</b></summary>
 
 The generator is a command line tool that be run manually or as part of a larger workflow. Simply call `/path/to/mockingbird generate ...` with the [available generator options](https://github.com/birdrides/mockingbird#generate).
 
