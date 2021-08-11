@@ -1,4 +1,4 @@
-`There are a number of options for manually integrating Mockingbird into your build system. At a high level you’ll need to reference the command line tool and run it whenever mocks should be generated.
+There are a number of options for manually integrating Mockingbird into your build system. At a high level you’ll need to reference the command line tool and run it whenever mocks should be generated.
 
 ## Step 1 - Reference the command line tool
 
