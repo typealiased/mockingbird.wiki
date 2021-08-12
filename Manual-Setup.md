@@ -10,7 +10,7 @@ Mockingbird comes with [a launcher](https://github.com/birdrides/mockingbird/blo
 - CocoaPods: `Pods/MockingbirdFramework/mockingbird generate ...`
 - Carthage: `Carthage/Checkouts/mockingbird generate ...`
 - Swift Package Manager:
-```
+```bash
 DERIVED_DATA="$(echo "${OBJROOT}" | pcregrep -o1 '(/.*)/Build')"
 REPO_PATH="${DERIVED_DATA}/SourcePackages/checkouts/mockingbird"
 "${REPO_PATH}/mockingbird" generate ...
