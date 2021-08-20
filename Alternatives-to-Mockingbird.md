@@ -69,7 +69,7 @@ Hover over or long press items marked with † for additional information.
 
 ## Types of Mocking Frameworks
 
-Mocking frameworks for Swift can vary significantly in scope and features. To disambiguate the space, we define three distinct categories.
+Mocking frameworks for Swift can vary significantly in terms of features. There are roughly three distinct types:
 
 1. [Toolkits for Hand-Writing Mocks](#1-toolkits-for-hand-writing-mocks)
 2. [Standalone Mock Generators](#2-standalone-mock-generators)
