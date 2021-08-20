@@ -92,8 +92,8 @@ Mocks are hand-written, but some boilerplate such as storing the number of invoc
 
 #### Examples
 
-- Mockit
-- InstantMock
+- [Mockit](https://github.com/sabirvirtuoso/Mockit)
+- [InstantMock](https://github.com/pirishd/InstantMock)
 
 ### 2. Standalone Mock Generators
 
@@ -114,8 +114,8 @@ Mocks are generated with implementations that use properties to store data about
 
 #### Examples
 
-- Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”
-- Mockolo
+- [Sean Henry’s “Swift Mock Generator Xcode Source Editor Extension”](https://github.com/seanhenry/SwiftMockGeneratorForXcode)
+- [Mockolo](https://github.com/uber/mockolo)
 
 ### 3. Mock Generators with a Testing Framework
 
@@ -135,6 +135,6 @@ Mocks are generated with implementations that use a custom testing framework to 
 
 #### Examples
 
-- Mockingbird
-- Cuckoo
-- SwiftyMocky
+- [Mockingbird](https://github.com/birdrides/mockingbird)
+- [Cuckoo](https://github.com/Brightify/Cuckoo)
+- [SwiftyMocky](https://github.com/MakeAWishFoundation/SwiftyMocky)
