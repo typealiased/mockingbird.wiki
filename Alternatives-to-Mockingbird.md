@@ -14,8 +14,6 @@ Based on Lattner’s response, it seems unlikely that Swift will gain powerful e
 
 ### Feature Comparison
 
-Using a mock generator with a testing framework seems to make [the most sense](#types-of-mocking-frameworks) given the value provided to developers versus the cost needed to integrate and maintain the framework. As such, we will only compare this type of mocking framework below:
-
 - ✅ = Full support
 - ✴️ = Partial support (significant known limitations or issues)
 - ❌ = No support
