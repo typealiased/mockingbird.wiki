@@ -19,6 +19,7 @@ _(Empty entries indicate that the feature is not applicable for the given mock t
 | | | | |
 | Parameterless Initialization | ✅ | ❌ | ✅ | ✅ |
 | Superclass Forwarding |   | ✅ | ✅ |   |
+| Partial Mocks on Generic Types | ✴️ | ✴️ | ✴️ |   |
 | | | | |
 | Obj-C Dynamic Properties |   |   |   | ✴️ |
 | | | | |
