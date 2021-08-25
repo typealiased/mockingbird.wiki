@@ -24,8 +24,9 @@ Hover over or long press items marked with † for additional information.
 | --- | --- | --- | --- |
 | Protocol Mocks | ✅ | ✅ | ✅ |
 | Class Mocks | ✅ | ✅ | ❌ |
-| Partial Mocks (Spy) | ✅ (v0.18) | ✅ | ❌ |
-| Objective-C Mocks | ✅ (v0.18) | ✅ | [❌†](# "Unable to mock types written in Objective-C") |
+| Partial Class Mocks | ✅ | ✅ | ❌ |
+| Partial Protocol Mocks | ✅ | ❌ | ❌ |
+| Objective-C Mocks | ✅ | ✅ | ❌ |
 | | | | |
 | Protocol Inheritance | ✅ | ✅ | ✅ |
 | Class Inheritance | ✅ | ✅ | ❌ |
