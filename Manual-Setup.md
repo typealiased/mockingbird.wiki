@@ -60,7 +60,7 @@ Run any test to generate the initial `.generated.swift` mock files. By default, 
 <details>
 <summary><b>Option B: Generate mocks using a JSON project description instead of an Xcode project</b></summary>
 
-Mockingbird 0.16 and later supports parsing a JSON project description instead of an `.xcodeproj` file. This is particularly useful for custom build systems that don’t rely on Xcode such as Buck or Bazel. The JSON project description should contain both source and test targets and is compatible with the output from `$ swift package describe --type JSON` as 0.17.
+Mockingbird 0.16 and later supports parsing a JSON project description instead of an `.xcodeproj` file. This is particularly useful for custom build systems that don’t rely on Xcode such as Buck or Bazel. The JSON project description should contain both source and test targets and is compatible with the output from `$ swift package describe --type JSON` as of 0.17.
 
 <details>
 <summary><i>Example JSON project description.</i></summary>
