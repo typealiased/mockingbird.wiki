@@ -18,9 +18,12 @@ REPO_PATH="${DERIVED_DATA}/SourcePackages/checkouts/mockingbird"
 
 By default, the launcher will download the CLI from the [GitHub release artifacts](https://github.com/birdrides/mockingbird). If you self-host the CLI, you can specify a custom download URL in several different ways:
 
-- If you run a fork of the repo: `REPO_URL=https://github.com/<org>/<repo> /path/to/mockingbird`
-- If you host versioned artifacts in the format `${URL}/${VERSION}/Mockingbird[-cisafe].zip` then use `ARTIFACTS_URL=<url> /path/to/mockingbird`
-- If you host artifacts under a custom scheme such as a signed URL: `ZIP_RELEASE_URL=<url> /path/to/mockingbird`
+- If you run a fork of the repo
+  - `REPO_URL=https://github.com/<org>/<repo> /path/to/mockingbird`
+- If you host versioned artifacts in the format `<base_url>/<version>/Mockingbird[-cisafe].zip`
+  - `ARTIFACTS_URL=<url> /path/to/mockingbird`
+- If you host artifacts under a custom scheme such as a signed URL
+  - `ZIP_RELEASE_URL=<url> /path/to/mockingbird`
 
 Mockingbird will always attempt to verify the downloaded CLI’s code signature against the Bird Rides, Inc. [designated requirements](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/RequirementLang/RequirementLang.html) at `Codesigning/MockingbirdCli.dr`. To disable code signing checks, pass `VERIFY_SIGNATURES=0` to the launcher.
 
