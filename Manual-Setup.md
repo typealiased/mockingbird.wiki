@@ -7,8 +7,8 @@ There are a number of options for manually integrating Mockingbird into your bui
 
 Mockingbird comes with [a launcher](https://github.com/birdrides/mockingbird/blob/master/mockingbird) which is included in all supported package managers. If you don’t self-host the CLI, simply note the launcher path and continue to [Step 2](#step-2---run-the-generator):
 
-- CocoaPods: `Pods/MockingbirdFramework/mockingbird generate ...`
-- Carthage: `Carthage/Checkouts/mockingbird generate ...`
+- CocoaPods: `${SRCROOT}/Pods/MockingbirdFramework/mockingbird generate ...`
+- Carthage: `${SRCROOT}/Carthage/Checkouts/mockingbird generate ...`
 - Swift Package Manager:
 ```bash
 DERIVED_DATA="$(echo "${OBJROOT}" | pcregrep -o1 '(/.*)/Build')"
