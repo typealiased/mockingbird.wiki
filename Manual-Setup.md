@@ -18,8 +18,8 @@ REPO_PATH="${DERIVED_DATA}/SourcePackages/checkouts/mockingbird"
 
 By default, the launcher will download the CLI from the [GitHub release artifacts](https://github.com/birdrides/mockingbird). If you self-host the CLI, you can specify a custom download URL in several different ways:
 
-- If you run a fork of the repo
-  - `REPO_URL=https://github.com/<org>/<repo> /path/to/mockingbird`
+- If you run a fork of the repo on GitHub
+  - `REPO_URL=https://github.com/<org>/mockingbird /path/to/mockingbird`
 - If you host versioned artifacts in the format `<base_url>/<version>/Mockingbird[-cisafe].zip`
   - `ARTIFACTS_URL=<url> /path/to/mockingbird`
 - If you host artifacts under a custom scheme such as a signed URL
