@@ -26,3 +26,6 @@ _(Empty entries indicate that the feature is not applicable for the given mock t
 | Swift Final Keyword |   | ❌ | ✅ |   |
 | Swift Unavailable Method | ✴️ | ✴️ | ✴️ |   |
 | Swift Unavailable Property | ✴️ | ✴️ | ✴️ |   |
+| | | | |
+| Swift Async Method | ✴️ | ✴️ |   |   |
+| Swift Actors | ✴️ | ✴️ |   |   |
